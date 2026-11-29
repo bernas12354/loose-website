@@ -1,0 +1,353 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Phone from '../components/Phone.astro';
+import AppStoreBadge from '../components/AppStoreBadge.astro';
+import FaqList from '../components/FaqList.astro';
+import { SITE } from '../consts';
+import { faqJsonLd } from '../data/faqs';
+import { reviews } from '../data/reviews';
+import routineData from '../data/routines.json';
+import { getPosts, readingTime } from '../lib/blog';
+
+// "From the blog": the three posts most relevant to new visitors, in this order.
+const FEATURED_POSTS = ['best-stretching-apps-for-lifters', 'how-long-to-stretch-after-lifting', 'stretches-after-leg-day'];
+const allPosts = await getPosts();
+const featuredPosts = FEATURED_POSTS.map((id) => allPosts.find((p) => p.id === id && !p.data.draft)).filter((p) => p !== undefined);
+const routineCount = routineData.length;
+import { breadcrumbJsonLd, contactPoint } from '../lib/seo';
+
+const homeCards = [
+  { kicker: 'Guide', title: 'Post-workout stretching', text: 'Choose a routine for what you trained', href: '/post-workout-stretching/' },
+  { kicker: 'For you', title: 'Desk workers', text: 'Short daily routines for people who sit all day', href: '/for/desk-workers/' },
+  { kicker: 'Routines', title: `All ${routineCount} routines`, text: 'Gym recovery, body areas, morning and evening, splits and more', href: '/routines/' },
+  { kicker: 'Library', title: 'All stretches', text: 'How to do each one, with an easier version', href: '/stretches/' },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: SITE.name,
+    description: SITE.description,
+    operatingSystem: 'iOS',
+    applicationCategory: 'HealthApplication',
+    url: SITE.url,
+    downloadUrl: SITE.appStoreUrl,
+    image: `${SITE.url}/brand/app-icon-512.png`,
+  },
+  faqJsonLd(),
+  breadcrumbJsonLd([{ label: 'Home', href: '/' }]),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Loose',
+    url: SITE.url,
+    logo: `${SITE.url}/brand/app-icon-512.png`,
+    contactPoint,
+  },
+];
+---
+
+<BaseLayout
+  title="Loose: Stretching and Recovery app for iPhone"
+  description={`${SITE.description} Stretching after the gym, matched to the muscles you trained.`}
+  jsonLd={jsonLd}
+>
+    {/* Hero */}
+    <section class="hero">
+      <div class="sec-bg">
+        <div class="cloud" style="left:-4%;top:60px;width:340px;height:113px"></div>
+        <div class="cloud" style="left:88%;top:140px;width:300px;height:100px"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="hero-copy">
+          <h1>Stretch after<br />every workout</h1>
+          <p class="hero-lede">Loose builds a 5, 10 or 15 minute stretching routine for the muscles you just trained.</p>
+          <AppStoreBadge />
+        </div>
+        <div class="hero-stage">
+          <div class="note-card note-left">
+            <div class="note-kicker">LOOSE &middot; NOW</div>
+            <div class="note-title">Session done</div>
+            <div class="note-body">Give your legs 5 minutes to loosen up.</div>
+          </div>
+          <Phone
+            src="recommended"
+            alt="Loose home screen with the Thursday plan recommended routine"
+            width={310}
+            style="margin-bottom:-90px"
+            eager
+          />
+          <div class="note-card note-right">
+            <div class="note-kicker">YOUR PLAN</div>
+            <div class="note-title">You trained chest and triceps yesterday</div>
+            <div class="note-body">Today's routine is ready.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Plan */}
+    <section class="sec" id="how">
+      <div class="sec-bg" style="background:linear-gradient(#6FB4F5,#BFDEFB)">
+        <div class="dot" style="right:7%;top:200px;width:110px;height:110px;background:#FFC94A"></div>
+        <div class="cloud" style="left:4%;top:230px;width:240px;height:80px"></div>
+        <div class="hill" style="left:-10%;right:-10%;height:200px;background:#52C24F"></div>
+        <div class="dot" style="left:12%;top:90%;width:16px;height:16px"></div>
+        <div class="dot" style="left:30%;top:94%;width:12px;height:12px"></div>
+        <div class="dot" style="left:62%;top:92%;width:14px;height:14px"></div>
+        <div class="dot" style="left:85%;top:95%;width:16px;height:16px"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="feature">
+          <div class="feature-copy">
+            <div class="eyebrow">Your plan</div>
+            <h2>Tell Loose when you train</h2>
+            <p>
+              Pick your training days and muscles. Loose shows what you just trained and what is ready, so you
+              always know what to stretch next.
+            </p>
+          </div>
+          <div class="feature-media">
+            <Phone src="plan" alt="Loose Plan screen with a body map and weekly schedule" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Gym recovery */}
+    <section class="sec">
+      <div class="sec-bg" style="background:linear-gradient(#BFDEFB,#8CCBFB)">
+        <div class="cloud" style="left:-4%;top:180px;width:320px;height:106px"></div>
+        <div class="cloud" style="left:78%;top:60%;width:280px;height:93px"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="feature reverse">
+          <div class="feature-copy">
+            <div class="eyebrow">Gym recovery</div>
+            <h2>The right routine for the muscle you trained</h2>
+            <p>
+              Chest and triceps yesterday? Your Recommended card on Home already has the routine, in 5, 10 or 15
+              minutes.
+            </p>
+          </div>
+          <div class="feature-media">
+            <Phone src="routine-shoulders" alt="Shoulders routine with a timer for each stretch" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Any time of day */}
+    <section class="sec" id="stretches" style="padding-bottom:60px">
+      <div class="sec-bg" style="background:linear-gradient(#8CCBFB,#DCEEFF)">
+        <div class="hill" style="left:-10%;right:-10%;height:300px;background:#62C063"></div>
+      </div>
+      <div class="sec-inner center">
+        <h2 class="big-h2">Stretch any time of day</h2>
+        <p class="center-lede">
+          Wake up, daily, before bed. Short routines with a timer and one stretch at a time.
+        </p>
+        <div class="trio">
+          <Phone src="wake-up" alt="Wake Up routine card" width={290} style="margin-top:30px" />
+          <Phone src="daily-stretch" alt="Daily Stretch routine card" width={290} />
+          <Phone src="before-bed" alt="Before Bed routine card" width={290} style="margin-top:30px" />
+        </div>
+      </div>
+    </section>
+
+    {/* Beyond the gym */}
+    <section class="sec on-dark">
+      <div
+        class="sec-bg"
+        style="background:linear-gradient(#DCEEFF 0%,#F2A55B 30%,#EE7F1B 55%,#FFC23C 100%)"
+      >
+        <div
+          class="dot"
+          style="right:12%;bottom:140px;width:140px;height:140px;background:#FFC83A;box-shadow:0 0 0 40px rgba(255,235,170,.35),0 0 0 85px rgba(255,235,170,.18)"
+        >
+        </div>
+        <div class="hill" style="left:-30%;right:10%;height:230px;background:#78B83A"></div>
+        <div class="hill" style="left:10%;right:-30%;height:170px;background:#3F9B3C"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="feature">
+          <div class="feature-copy">
+            <div class="eyebrow" style="color:#FFF0C2">Beyond the gym</div>
+            <h2>Posture, tech neck, splits and more</h2>
+            <p style="color:rgba(255,255,255,.95)">
+              Desk day? Browse by area and pick a routine for the part of your body that feels stuck.
+            </p>
+          </div>
+          <div class="feature-media">
+            <Phone src="browse-categories" alt="Browse by category screen" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Habit */}
+    <section class="sec on-dark">
+      <div class="sec-bg" style="background:linear-gradient(#FFC23C 0%,#F58A5B 40%,#7C5CC4 100%)">
+        <div class="dot" style="left:8%;top:60%;width:420px;height:420px;background:rgba(255,200,120,.18)"></div>
+        <div class="dot" style="left:84%;top:30%;width:5px;height:5px;opacity:.8"></div>
+        <div class="dot" style="left:70%;top:12%;width:4px;height:4px;opacity:.7"></div>
+        <div class="dot" style="left:90%;top:60%;width:4px;height:4px;opacity:.6"></div>
+        <div class="dot" style="left:15%;top:20%;width:4px;height:4px;opacity:.6"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="feature reverse">
+          <div class="feature-copy">
+            <div class="eyebrow" style="color:#FFF3C9">Habit</div>
+            <h2>Watch the habit build</h2>
+            <p style="color:#FFF1E6">
+              Your Looseness Score, streak and a yearly calendar show every routine you complete.
+            </p>
+          </div>
+          <div class="feature-media">
+            <Phone src="looseness-score" alt="Looseness Score and streak screen" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Custom routines */}
+    <section class="sec on-dark">
+      <div
+        class="sec-bg"
+        style="background:linear-gradient(#7C5CC4 0%,#343C9E 40%,#161A52 75%,#0E7A8C 100%)"
+      >
+        <div class="dot" style="left:55%;top:60px;width:620px;height:620px;background:rgba(120,190,255,.18)"></div>
+        <div class="dot" style="left:8%;top:24%;width:6px;height:6px;opacity:.9"></div>
+        <div class="dot" style="left:22%;top:70%;width:4px;height:4px;opacity:.7"></div>
+        <div class="dot" style="left:47%;top:19%;width:5px;height:5px;opacity:.8"></div>
+        <div class="dot" style="left:64%;top:30%;width:7px;height:7px;opacity:.9"></div>
+        <div class="dot" style="left:78%;top:82%;width:5px;height:5px;opacity:.7"></div>
+        <div class="dot" style="left:91%;top:28%;width:6px;height:6px;opacity:.8"></div>
+        <div class="dot" style="left:35%;top:90%;width:4px;height:4px;opacity:.6"></div>
+        <div class="dot" style="left:52%;top:60%;width:4px;height:4px;opacity:.6"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="feature">
+          <div class="feature-copy">
+            <div class="eyebrow" style="color:#8FD3FF">Custom routines</div>
+            <h2>Build your own routine</h2>
+            <p style="color:#DCE3FA">
+              Add the stretches you want and set the time for each one. Save it as After the gym or Leg day.
+            </p>
+          </div>
+          <div class="feature-media" style="flex-basis:620px">
+            <div class="duo">
+              <Phone src="custom-routines" alt="Custom routines screen" width={270} />
+              <Phone
+                src="routine-core"
+                alt="Core routine with adjustable stretch timers"
+                width={270}
+                style="margin-top:50px"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Routines for daily life and training */}
+    <section class="sec" style="padding:240px var(--gutter) 60px">
+      <div class="sec-bg" style="background:linear-gradient(#0E7A8C,#8CCBFB 30%,#DCEEFF)"></div>
+      <div class="sec-inner">
+        <div class="home-cards-wrap">
+          <h2 class="big-h2" style="text-align:center">Stretching routines for daily life and training</h2>
+          <div class="home-cards">
+            {
+              homeCards.map((c) => (
+                <a class="home-card" href={c.href}>
+                  <span class="home-card-kicker">{c.kicker}</span>
+                  <strong>{c.title}</strong>
+                  <span>{c.text}</span>
+                </a>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* From the blog */}
+    {
+      featuredPosts.length > 0 && (
+        <section class="sec home-blog">
+          <div class="sec-bg" style="background:#DCEEFF" />
+          <div class="sec-inner">
+            <div class="home-cards-wrap">
+              <h2 class="big-h2" style="text-align:center">From the blog</h2>
+              <div class="home-cards home-cards-3">
+                {featuredPosts.map((p) => (
+                  <a class="home-card" href={`/blog/${p.id}/`}>
+                    <span class="home-card-kicker">
+                      {p.data.category} · {readingTime(p.body)} min read
+                    </span>
+                    <strong>{p.data.title}</strong>
+                    <span>{p.data.description}</span>
+                  </a>
+                ))}
+              </div>
+              <p class="home-blog-more">
+                <a href="/blog/">All articles</a>
+              </p>
+            </div>
+          </div>
+        </section>
+      )
+    }
+
+    {/* Reviews: only real reviews from src/data/reviews.ts. While that list is empty nothing is
+        rendered at all (no section, no placeholder, no spacing), in dev and production. */}
+    {
+      reviews.length > 0 && (
+        <section class="sec" style="padding:200px var(--gutter) 40px">
+          <div class="sec-bg" style="background:#DCEEFF" />
+          <div class="sec-inner">
+            <div class="home-cards-wrap">
+              <h2 class="big-h2" style="text-align:center">What people say</h2>
+              <div class="home-cards">
+                {reviews.map((r) => (
+                  <figure class="home-card review">
+                    <blockquote>“{r.quote}”</blockquote>
+                    <figcaption>
+                      {r.name}, {r.source}, {r.rating}/5
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )
+    }
+
+    {/* FAQ */}
+    <section class="sec home-faq">
+      <div class="sec-bg" style="background:linear-gradient(#DCEEFF,#DCEEFF)"></div>
+      <div class="sec-inner">
+        <div class="faq" id="faq">
+          <h2>Questions</h2>
+          <FaqList />
+        </div>
+      </div>
+    </section>
+
+    {/* Final download section */}
+    <section class="sec" id="download" style="padding:240px var(--gutter) 100px">
+      <div class="sec-bg" style="background:linear-gradient(#DCEEFF,#8CCBFB)">
+        <div class="cloud" style="left:6%;top:60%;width:300px;height:100px"></div>
+        <div class="cloud" style="left:80%;top:30%;width:260px;height:86px"></div>
+      </div>
+      <div class="sec-inner">
+        <div class="cta">
+          <h2 class="big-h2">Your next workout deserves a cooldown</h2>
+          <p class="center-lede" style="margin:0">{SITE.description}</p>
+          <AppStoreBadge />
+        </div>
+      </div>
+    </section>
+</BaseLayout>

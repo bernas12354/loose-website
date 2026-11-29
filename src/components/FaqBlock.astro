@@ -1,0 +1,25 @@
+---
+import type { FaqItem } from '../lib/seo';
+interface Props {
+  items: FaqItem[];
+  title?: string;
+  id?: string;
+}
+const { items, title = 'Questions', id = 'faq' } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <section class="block" id={id}>
+      <h2>{title}</h2>
+      <div class="faq-list">
+        {items.map((f) => (
+          <details open>
+            <summary>{f.q}</summary>
+            <div class="answer">{f.a}</div>
+          </details>
+        ))}
+      </div>
+    </section>
+  )
+}

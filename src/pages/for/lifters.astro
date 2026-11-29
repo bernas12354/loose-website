@@ -1,0 +1,7 @@
+---
+import GuidePage from '../../components/GuidePage.astro';
+import { guides } from '../../data/guides';
+const guide = guides.find((g) => g.path === '/for/lifters/')!;
+---
+
+<GuidePage guide={guide} />

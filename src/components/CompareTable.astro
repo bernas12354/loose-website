@@ -1,0 +1,40 @@
+---
+// Comparison table (real HTML table, plain-text values). Any null value reads "Not verified".
+import { NOT_VERIFIED, ROW_LABELS, type Row } from '../data/competitors';
+
+interface Col {
+  name: string;
+  facts: Record<Row, string | null>;
+}
+interface Props {
+  cols: Col[];
+  rows?: Row[];
+  caption: string;
+}
+const { cols, rows = Object.keys(ROW_LABELS) as Row[], caption } = Astro.props;
+---
+
+<div class="table-wrap">
+  <table>
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Feature</th>
+        {cols.map((c) => <th scope="col">{c.name}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((row) => (
+          <tr>
+            <th scope="row">{ROW_LABELS[row]}</th>
+            {cols.map((c) => {
+              const v = c.facts[row];
+              return v ? <td>{v}</td> : <td class="nv">{NOT_VERIFIED}</td>;
+            })}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

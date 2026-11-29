@@ -1,0 +1,128 @@
+---
+// The full routine library, mirroring the sections of the app's Home screen.
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import routineData from '../../data/routines.json';
+import sections from '../../data/routine-sections.json';
+import { routineMeta } from '../../data/routine-meta';
+import { SITE } from '../../consts';
+
+type R = (typeof routineData)[number] & {
+  levels?: { minutes: number; exercises: unknown[] }[];
+  exercises?: unknown[];
+  minutes?: number;
+  approxStretches?: number;
+};
+const bySlug = Object.fromEntries(routineData.map((r) => [r.slug, r as R]));
+
+// Card facts: duration and number of stretches, as plain text.
+const facts = (r: R) => {
+  if (r.levels) {
+    const mins = r.levels.map((l) => l.minutes);
+    const counts = r.levels.map((l) => l.exercises.length);
+    return { duration: `${Math.min(...mins)} to ${Math.max(...mins)} min`, stretches: `${Math.min(...counts)} to ${Math.max(...counts)} stretches`, levels: '3 levels' };
+  }
+  if (r.exercises) return { duration: `${r.minutes} min`, stretches: `${r.exercises.length} stretches`, levels: null };
+  return { duration: `About ${r.minutes} min`, stretches: `About ${r.approxStretches} stretches, new every day`, levels: null };
+};
+
+const sectionIntro: Record<string, string> = {
+  'gym-recovery': 'A routine for each training day, at Beginner, Intermediate and Advanced level.',
+  'browse-by-area': 'One routine per body area, each at three levels.',
+  daily: 'Short routines for the morning, any time of day and the evening.',
+  category: 'Routines for a specific goal, some as a series that builds step by step.',
+};
+
+const total = routineData.length;
+const summary = sections.map((s) => `${s.name.toLowerCase()} (${s.routines.length})`).join(', ').replace(/, ([^,]*)$/, ' and $1');
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Loose stretching routines',
+    numberOfItems: total,
+    itemListElement: routineData.map((r, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: `${r.name} stretching routine`,
+      url: `${SITE.url}/routines/${r.slug}/`,
+    })),
+  },
+];
+---
+
+<ContentLayout
+  title={`Stretching routines: all ${total} routines in the Loose app`}
+  description={`All ${total} stretching routines in the Loose app, in ${sections.length} sections: gym recovery, body areas, morning and evening, and categories such as splits.`}
+  h1="Stretching routines"
+  answer={`Loose has ${total} stretching routines in ${sections.length} sections: ${summary}. Each routine page lists every stretch and its timing.`}
+  eyebrow="Routines"
+  crumbs={[{ label: 'Routines', href: '/routines/' }]}
+  faq={[
+    {
+      q: 'How many routines does Loose have?',
+      a: `${total}, in ${sections.length} sections: ${summary}. You can also build your own custom routines.`,
+    },
+    {
+      q: 'Which routine should I do after my workout?',
+      a: 'The one that matches what you trained. Push day after chest, shoulders and triceps, pull day after back and biceps, lower body (leg day) after lower-body work.',
+    },
+    {
+      q: 'What do the levels mean?',
+      a: 'Gym recovery and body-area routines come at Beginner, Intermediate and Advanced level, which change the number of stretches and how long each one lasts.',
+    },
+    {
+      q: 'Can I make my own routine?',
+      a: 'Yes. Loose lets you build a custom routine from its stretches and set the time for each one.',
+    },
+  ]}
+  related={[
+    { href: '/post-workout-stretching/', label: 'Post-workout stretching guide' },
+    { href: '/stretches/', label: 'All stretches' },
+    { href: '/features/custom-routines/', label: 'Build your own routine' },
+  ]}
+  jsonLd={jsonLd}
+  wide
+>
+  <nav class="group-jump" aria-label="Jump to a section">
+    {
+      sections.map((s) => (
+        <a href={`#${s.id}`}>
+          {s.name} <span>({s.routines.length})</span>
+        </a>
+      ))
+    }
+  </nav>
+
+  {
+    sections.map((s) => (
+      <section class="block routine-section" id={s.id}>
+        <h2>
+          {s.name} <span class="meta" style="display:inline">({s.routines.length})</span>
+        </h2>
+        <p>{sectionIntro[s.id]}</p>
+        <div class="card-grid">
+          {s.routines.map((slug) => {
+            const r = bySlug[slug];
+            const f = facts(r);
+            return (
+              <article class="card linked">
+                <h3>
+                  <a href={`/routines/${r.slug}/`}>{r.name}</a>
+                </h3>
+                {routineMeta[r.slug].focus.toLowerCase() !== r.name.toLowerCase() && (
+                  <p>{routineMeta[r.slug].focus.charAt(0).toUpperCase() + routineMeta[r.slug].focus.slice(1)}</p>
+                )}
+                <div class="meta">
+                  <span>{f.duration}</span>
+                  <span>{f.stretches}</span>
+                  {f.levels && <span>{f.levels}</span>}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ))
+  }
+</ContentLayout>

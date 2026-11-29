@@ -1,0 +1,56 @@
+---
+import ContentLayout from '../layouts/ContentLayout.astro';
+---
+
+<ContentLayout
+  title="Wellness disclaimer | Loose"
+  description="Loose and loosestretching.com are for general fitness and wellness only, not medical advice. Stretching is not a proven way to prevent injury or soreness."
+  h1="Wellness disclaimer"
+  answer="Loose and this website are for general fitness and wellness only. They are not medical advice, and nothing here diagnoses, treats or prevents any condition."
+  eyebrow="Legal"
+  crumbs={[{ label: 'Wellness disclaimer', href: '/wellness-disclaimer/' }]}
+  related={[
+    { href: '/about/', label: 'About Loose' },
+    { href: '/terms/', label: 'Terms of use' },
+  ]}
+  download={false}
+  wellness={false}
+>
+  <section class="block">
+    <h2>General wellness only</h2>
+    <p>
+      The Loose app and loosestretching.com offer general information and guided stretching routines for fitness and
+      wellness. They are not a medical device and are not a substitute for advice from a doctor, physiotherapist or other
+      qualified professional.
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>What stretching does not do</h2>
+    <p>
+      Stretching is not a proven way to prevent injury or muscle soreness. We describe stretching in terms of
+      flexibility, range of motion, mobility and building a habit, and make no other promises.
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>Stretch safely</h2>
+    <ul>
+      <li>Stay within a comfortable range. A stretch should feel like mild tension, never pain.</li>
+      <li>Stop if anything hurts, and do not force a position.</li>
+      <li>
+        Talk to a qualified professional before starting if you are pregnant, recovering from an injury or surgery, or have
+        a health condition.
+      </li>
+      <li>Use the easier versions on our stretch pages when you are new to a stretch.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2>Your responsibility</h2>
+    <p>
+      You use the app and the information on this site at your own risk. If you have any concern about your health, seek
+      professional advice before you stretch.
+    </p>
+  </section>
+</ContentLayout>

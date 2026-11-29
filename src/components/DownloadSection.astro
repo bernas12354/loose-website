@@ -1,0 +1,16 @@
+---
+import AppStoreBadge from './AppStoreBadge.astro';
+import { SITE } from '../consts';
+import AppIcon from './AppIcon.astro';
+interface Props {
+  title?: string;
+}
+const { title = 'Get Loose on your iPhone' } = Astro.props;
+---
+
+<aside class="download">
+  <AppIcon size={104} class="download-icon" />
+  <h2>{title}</h2>
+  <p>{SITE.description}</p>
+  <AppStoreBadge />
+</aside>

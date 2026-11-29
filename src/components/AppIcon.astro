@@ -1,0 +1,26 @@
+---
+// The real Loose app icon. The files are square (no baked corners); the iOS icon shape comes from
+// CSS (.app-icon: border-radius 22.37%, the iOS icon corner ratio).
+interface Props {
+  size: number; // displayed size in CSS px
+  eager?: boolean;
+  class?: string;
+}
+const { size, eager = false, class: extra } = Astro.props;
+const widths = [60, 120, 180, 512];
+const srcset = (ext: string) => widths.map((w) => `/brand/app-icon-${w}.${ext} ${w}w`).join(', ');
+---
+
+<picture class:list={['app-icon', extra]} style={`--icon-size:${size}px`}>
+  <source type="image/webp" srcset={srcset('webp')} sizes={`${size}px`} />
+  <img
+    src={`/brand/app-icon-${size <= 60 ? 120 : 180}.png`}
+    srcset={srcset('png')}
+    sizes={`${size}px`}
+    width={size}
+    height={size}
+    alt=""
+    loading={eager ? 'eager' : 'lazy'}
+    decoding="async"
+  />
+</picture>

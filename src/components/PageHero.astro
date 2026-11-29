@@ -1,0 +1,27 @@
+---
+// Sky-blue page header with the hero's soft clouds and breadcrumbs. Content sections that follow use the fade-overlap technique (class "sec").
+import Breadcrumbs from './Breadcrumbs.astro';
+import type { Crumb } from '../lib/seo';
+
+interface Props {
+  title: string;
+  intro?: string;
+  eyebrow?: string;
+  crumbs?: Crumb[]; // without Home
+}
+const { title, intro, eyebrow, crumbs } = Astro.props;
+---
+
+<section class="page-hero">
+  <div class="sec-bg">
+    <div class="cloud" style="left:-4%;top:40px;width:340px;height:113px"></div>
+    <div class="cloud" style="left:86%;top:120px;width:300px;height:100px"></div>
+  </div>
+  <div class="sec-inner page-hero-copy">
+    {crumbs && <Breadcrumbs crumbs={[{ label: 'Home', href: '/' }, ...crumbs]} />}
+    {eyebrow && <div class="eyebrow">{eyebrow}</div>}
+    <h1>{title}</h1>
+    {intro && <p class="hero-lede answer-first">{intro}</p>}
+    <slot />
+  </div>
+</section>

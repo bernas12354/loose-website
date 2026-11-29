@@ -1,0 +1,280 @@
+---
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import stretchData from '../../data/stretches.json';
+import routineData from '../../data/routines.json';
+import { guides } from '../../data/stretch-guides';
+import { fitDescription, fitTitle, howToJsonLd, reviewedFor, type FaqItem } from '../../lib/seo';
+
+type Stretch = (typeof stretchData)[number];
+
+export function getStaticPaths() {
+  return stretchData.map((s) => ({ params: { slug: s.slug }, props: { stretch: s } }));
+}
+
+const { stretch } = Astro.props as { stretch: Stretch };
+const guide = guides[stretch.slug];
+const path = `/stretches/${stretch.slug}/`;
+const name = stretch.name;
+const img = stretch.image; // illustration from the app (npm run sync-stretches)
+const lower = name.toLowerCase();
+const steps = stretch.steps.length ? stretch.steps : (guide?.steps ?? []);
+const areasText = stretch.areas.length
+  ? stretch.areas.length === 1
+    ? stretch.areas[0].toLowerCase()
+    : `${stretch.areas.slice(0, -1).join(', ').toLowerCase()} and ${stretch.areas.at(-1)!.toLowerCase()}`
+  : '';
+const routines = routineData.filter((r) => stretch.routines.includes(r.slug));
+const equipment = stretch.equipment === 'wall' ? 'A wall' : stretch.equipment === 'doorway' ? 'A doorway' : 'None';
+const kind = stretch.kind === 'dynamic' ? 'Dynamic (moving)' : stretch.kind === 'static' ? 'Static hold' : null;
+const range = stretch.durationRange && stretch.durationRange[0] !== stretch.durationRange[1] ? stretch.durationRange : null;
+
+const answer = [
+  guide?.summary ?? `${name} is one of the stretches in the Loose app.`,
+  stretch.defaultDuration
+    ? `In Loose it is ${stretch.kind === 'dynamic' ? 'done' : 'held'} for ${stretch.defaultDuration} seconds by default${areasText ? ` and is used for the ${areasText}` : ''}.`
+    : areasText
+      ? `In Loose it is used for the ${areasText}.`
+      : '',
+]
+  .filter(Boolean)
+  .join(' ');
+
+const faq: FaqItem[] = [];
+if (stretch.defaultDuration) {
+  faq.push({
+    q: `How long should I hold the ${lower}?`,
+    a: `${stretch.defaultDuration} seconds is the most common time in Loose routines.${range ? ` Depending on the routine and level, Loose uses between ${range[0]} and ${range[1]} seconds.` : ''} You can change the time for each stretch in the app.`,
+  });
+}
+if (areasText) {
+  faq.push({ q: `What does the ${lower} stretch?`, a: `The ${areasText}. Those are the body areas Loose uses it for in its routines.` });
+}
+faq.push({
+  q: `Do I need equipment for the ${lower}?`,
+  a: stretch.equipment ? `Yes. You need ${equipment.toLowerCase()}. Nothing else is required.` : 'No. You only need some floor space, and a mat if you are on a hard floor.',
+});
+if (stretch.level) {
+  faq.push({
+    q: `Is the ${lower} good for beginners?`,
+    a:
+      stretch.level === 'Beginner'
+        ? 'Yes. Loose uses it in its Beginner routines.'
+        : `It first appears at the ${stretch.level} level in Loose. If you are new to it, start with the easier version on this page.`,
+  });
+}
+if (routines.length) {
+  faq.push({
+    q: `Which Loose routines include the ${lower}?`,
+    a:
+      routines.length > 6
+        ? `${routines.length} routines, including ${routines.slice(0, 6).map((r) => r.name).join(', ')}. The full list is on this page.`
+        : `${routines.map((r) => r.name).join(', ')}. It appears in each of these routines (in at least one level where a routine has levels).`,
+  });
+}
+faq.push({
+  q: 'Should a stretch hurt?',
+  a: 'No. Aim for mild tension, never pain. Ease off or stop if anything hurts, and ask a qualified professional if you have an injury or pain.',
+});
+
+// Related: hand-picked stretches first (stretch-guides.ts `related`), then the most shared body
+// areas, then same position, then name. A stretch without body areas borrows its picks' areas.
+const bySlug = Object.fromEntries(stretchData.map((s) => [s.slug, s]));
+const picks = (guide?.related ?? []).map((slug) => bySlug[slug]).filter((s) => s && s.slug !== stretch.slug);
+// Without own body areas, borrow the first pick's areas and favour close matches (few extra areas).
+const borrowed = !stretch.areas.length;
+const matchAreas = borrowed ? (picks[0]?.areas ?? []) : stretch.areas;
+const auto = stretchData
+  .filter((s) => s.slug !== stretch.slug && !picks.includes(s))
+  .map((s) => ({
+    s,
+    score:
+      s.areas.filter((a) => matchAreas.includes(a)).length * 2 +
+      (s.position && s.position === stretch.position ? 1 : 0) -
+      (borrowed ? s.areas.filter((a) => !matchAreas.includes(a)).length * 0.5 : 0),
+  }))
+  .sort((a, b) => b.score - a.score || a.s.name.localeCompare(b.s.name))
+  .map(({ s }) => s);
+const related = [...picks, ...auto]
+  .slice(0, 6)
+  .map((s) => ({ href: `/stretches/${s.slug}/`, label: s.name, note: s.areas.slice(0, 3).join(', ') || undefined }));
+
+const jsonLd = steps.length
+  ? [
+      howToJsonLd({
+        name: `How to do the ${lower}`,
+        description: guide?.summary ?? answer,
+        path,
+        reviewed: reviewedFor(path),
+        totalSeconds: stretch.defaultDuration ?? undefined,
+        steps: steps.map((t, i) => ({ name: `Step ${i + 1}`, text: t })),
+      }),
+    ]
+  : [];
+// Title: richest version that fits in 60 characters. Description: 140–160 characters, answer first.
+const pageTitle = steps.length
+  ? fitTitle([
+      `${name}: how to do it, muscles and timing | Loose`,
+      `${name}: how to do it and timing | Loose`,
+      `${name}: how to do it | Loose`,
+      `${name} stretch | Loose`,
+    ])
+  : fitTitle([`${name}: muscles, timing and easier version | Loose`, `${name}: muscles and timing | Loose`, `${name} stretch | Loose`]);
+const positionText = stretch.position === 'floor' ? 'floor' : stretch.position;
+// First sentence: richest version within 160 characters (fewer areas, then no hold, then no areas).
+const areaNames = stretch.areas.map((a) => a.toLowerCase());
+const shortAreas = areaNames.length > 3 ? `${areaNames.slice(0, 3).join(', ')} and more` : areasText;
+const sentence = (areas: string | null, hold: boolean) => {
+  const parts = [
+    steps.length ? 'step-by-step instructions' : null,
+    areas ? `body areas (${areas})` : null,
+    hold && stretch.defaultDuration ? `a ${stretch.defaultDuration}-second default hold` : null,
+    'common mistakes',
+    'an easier version',
+  ].filter(Boolean) as string[];
+  return `How to do the ${lower}: ${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}.`;
+};
+const firstSentence = [sentence(areasText, true), sentence(shortAreas, true), sentence(shortAreas, false), sentence(null, true)].find((x) => x.length <= 160) ?? sentence(null, false);
+const pageDescription = fitDescription([
+  firstSentence,
+  positionText ? `A ${positionText} stretch${stretch.equipment ? ` that uses ${stretch.equipment === 'wall' ? 'a wall' : 'a doorway'}` : ''}, used in ${routines.length} Loose routine${routines.length === 1 ? '' : 's'}.` : '',
+  'Useful for stretching after the gym or at home.',
+  'For stretching after the gym.',
+].filter(Boolean));
+---
+
+<ContentLayout
+  title={pageTitle}
+  description={pageDescription}
+  h1={name}
+  answer={answer}
+  eyebrow="Stretch"
+  crumbs={[
+    { label: 'Stretches', href: '/stretches/' },
+    { label: name, href: path },
+  ]}
+  faq={faq}
+  related={related}
+  jsonLd={jsonLd}
+  ogImage={img?.og}
+>
+
+  {
+    (steps.length > 0 || img) && (
+      <section class="block" id="how-to">
+        <div class:list={['howto', { 'no-steps': !steps.length }]}>
+          {steps.length > 0 && (
+            <div>
+              <h2>How to do the {lower}</h2>
+              <ol>
+                {steps.map((s, i) => (
+                  <li id={`step-${i + 1}`}>{s}</li>
+                ))}
+              </ol>
+            </div>
+          )}
+          {img && (
+            <figure class="stretch-figure">
+              <img
+                src={img.detail.src}
+                srcset={`${img.card.src} ${img.card.width}w, ${img.detail.src} ${img.detail.width}w`}
+                sizes="(max-width: 760px) 260px, 320px"
+                width={img.detail.width}
+                height={img.detail.height}
+                alt={`Illustration of the ${name} stretch`}
+                decoding="async"
+                fetchpriority="high"
+              />
+            </figure>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="block">
+    <h2>At a glance</h2>
+    <div class="table-wrap compact">
+      <table>
+        <caption>{name} in the Loose app</caption>
+        <tbody>
+          {
+            stretch.areas.length > 0 && (
+              <tr>
+                <th scope="row">Body areas</th>
+                <td>{stretch.areas.join(', ')}</td>
+              </tr>
+            )
+          }
+          {
+            stretch.defaultDuration && (
+              <tr>
+                <th scope="row">Default duration</th>
+                <td>
+                  {stretch.defaultDuration} seconds{range && ` (${range[0]} to ${range[1]} seconds depending on the routine)`}
+                </td>
+              </tr>
+            )
+          }
+          {
+            stretch.level && (
+              <tr>
+                <th scope="row">Level</th>
+                <td>From {stretch.level}</td>
+              </tr>
+            )
+          }
+          {
+            kind && (
+              <tr>
+                <th scope="row">Type</th>
+                <td>{kind}</td>
+              </tr>
+            )
+          }
+          <tr>
+            <th scope="row">Equipment</th>
+            <td>{equipment}</td>
+          </tr>
+          {
+            stretch.aliases.length > 0 && (
+              <tr>
+                <th scope="row">Also called in the app</th>
+                <td>{stretch.aliases.join(', ')}</td>
+              </tr>
+            )
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {
+    guide && (
+      <section class="block">
+        <h2>Common mistakes</h2>
+        <ul>
+          {guide.mistakes.map((m) => (
+            <li>{m}</li>
+          ))}
+        </ul>
+        <h3>Easier version</h3>
+        <p>{guide.easier}</p>
+      </section>
+    )
+  }
+
+  {
+    routines.length > 0 && (
+      <section class="block">
+        <h2>Loose routines with the {lower}</h2>
+        <ul>
+          {routines.map((r) => (
+            <li>
+              <a href={`/routines/${r.slug}/`}>{r.name} stretching routine</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</ContentLayout>

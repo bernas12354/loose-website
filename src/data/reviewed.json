@@ -1,0 +1,8 @@
+{
+  "_comment": "Last reviewed dates (YYYY-MM-DD). 'default' applies to every page without an override. Used for the visible 'Last reviewed' line, JSON-LD dateModified and sitemap lastmod. Blog posts use their own date/updated front matter instead.",
+  "default": "2026-11-29",
+  "overrides": {
+    "/privacy/": "2026-07-01",
+    "/terms/": "2026-07-02"
+  }
+}

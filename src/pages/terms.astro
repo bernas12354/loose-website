@@ -1,0 +1,15 @@
+---
+import LegalPage from '../components/LegalPage.astro';
+// Text: the Loose app's published Terms and Conditions (the page the app links to), reproduced
+// verbatim except section 3, where the price, trial and "freemium" lines are left out (site rule:
+// no pricing on the website); its billing terms are unchanged.
+import { Content } from '../legal/terms.md';
+---
+
+<LegalPage
+  title="Terms of Use"
+  description="Terms and Conditions for Loose: Stretching and Recovery, the iPhone stretching app: subscriptions, health disclaimer, accounts, liability and governing law."
+  updated="2026-07-02"
+>
+  <Content />
+</LegalPage>

@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import Phone from '../components/Phone.astro';
+import AppStoreBadge from '../components/AppStoreBadge.astro';
+import { SITE } from '../consts';
+import { reviewedFor } from '../lib/seo';
+const updated = reviewedFor('/how-it-works/');
+
+const title = 'How Loose works';
+const intro = 'Loose turns your training plan into short stretching routines, in five steps.';
+
+const steps = [
+  {
+    title: 'Tell Loose when you train',
+    text: 'Pick your training days and the muscles you work on each one. The Plan screen shows a body map of what you just trained, what is recovering and what is ready.',
+    screen: 'plan',
+    alt: 'Loose Plan screen with a body map and weekly training schedule',
+  },
+  {
+    title: 'Get a routine for the muscles you trained',
+    text: 'After a session, the Recommended card on Home has a routine for those muscles. Trained chest and triceps yesterday? Today’s routine focuses on them.',
+    screen: 'recommended',
+    alt: 'Loose home screen with a Recommended routine for chest and triceps',
+  },
+  {
+    title: 'Follow the stretches',
+    text: 'Each routine lists its stretches with a timer for each one, which you can adjust. Press Start and Loose guides you through one stretch at a time.',
+    screen: 'routine-core',
+    alt: 'Core routine with a list of stretches and a timer for each',
+  },
+  {
+    title: 'Watch your Looseness Score',
+    text: 'Every routine you complete counts toward your Looseness Score, your streak and a yearly calendar, so you can see the habit build.',
+    screen: 'looseness-score',
+    alt: 'Looseness Score screen with streak and yearly calendar',
+  },
+  {
+    title: 'Build your own routine',
+    text: 'Choose the stretches you want, set the time for each one and save the routine with your own name, like Leg day or After the gym.',
+    screen: 'custom-routines',
+    alt: 'Custom routines screen with saved routines',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How to use Loose to stretch after your workouts',
+    description: intro,
+    dateModified: updated,
+    tool: [{ '@type': 'HowToTool', name: 'Loose iPhone app' }],
+    step: steps.map((s, i) => ({
+      '@type': 'HowToStep',
+      position: i + 1,
+      name: s.title,
+      text: s.text,
+      image: new URL(`/screens/${s.screen}.jpg`, SITE.url).href,
+      url: `${SITE.url}/how-it-works/#step-${i + 1}`,
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title="How Loose works: stretching routines from your training plan"
+  description="How Loose works in five steps: set your training plan, get a routine for the muscles you trained, follow the stretches and watch the habit build."
+  jsonLd={jsonLd}
+  crumbs={[{ label: 'How it works', href: '/how-it-works/' }]}
+>
+  <PageHero title={title} intro={intro} eyebrow="How it works" crumbs={[{ label: 'How it works', href: '/how-it-works/' }]} />
+
+  <section class="sec content">
+    <div class="sec-bg">
+      <div class="cloud" style="left:70%;top:420px;width:280px;height:93px;opacity:.8"></div>
+      <div class="cloud" style="left:-6%;top:48%;width:300px;height:100px;opacity:.8"></div>
+    </div>
+    <div class="sec-inner">
+      <ol class="steps">
+        {
+          steps.map((s, i) => (
+            <li class="step" id={`step-${i + 1}`}>
+              <div class="step-copy">
+                <div class="step-num" aria-hidden="true">{i + 1}</div>
+                <h2>{s.title}</h2>
+                <p>{s.text}</p>
+              </div>
+              <Phone src={s.screen} alt={s.alt} width={290} eager={i === 0} />
+            </li>
+          ))
+        }
+      </ol>
+
+      <div class="end-cta">
+        <h2>Try it after your next workout</h2>
+        <AppStoreBadge />
+        <a class="text-link" href="/faq/">Questions? Read the FAQ</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,498 @@
+/* Values copied from reference/homepage-mockup-reference.html */
+:root {
+  --ink: #0f1e4d;
+  --blue: #2e7ec1;
+  --body: #46537a;
+  --sky: #8ccbfb;
+  --sky-light: #dceeff;
+  --lede: #2b3b6b;
+  --eyebrow: #1f5fa3;
+  --gutter: clamp(16px, 4vw, 48px);
+  --fade: 140px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: #fff;
+  color: var(--body);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+}
+
+a:hover {
+  opacity: 0.9;
+}
+
+.page {
+  width: 100%;
+  min-width: 320px;
+  overflow: hidden;
+}
+
+/* ---------- Phone frame ---------- */
+.ph {
+  border: 9px solid #101319;
+  border-radius: 46px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 30px 60px rgba(15, 30, 77, 0.28);
+  flex: none;
+  max-width: 100%;
+  /* Never let a flex row stretch the frame taller than its screen (that caused a white strip). */
+  align-self: flex-start;
+}
+/* The screen has one fixed ratio (the app screenshots: 735x1600) for every phone on the site.
+   The screenshot always fills it; a screenshot with a different ratio is cropped, never letterboxed. */
+.ph picture {
+  display: block;
+  aspect-ratio: 735 / 1600;
+}
+.ph img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ---------- App Store button ---------- */
+.appstore {
+  display: inline-flex;
+  flex-direction: column;
+  background: #0b0b0f;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 10px 26px;
+  line-height: 1.1;
+}
+.appstore-small {
+  font-size: 12px;
+}
+.appstore-big {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px var(--gutter);
+  background: var(--sky);
+}
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  line-height: 1;
+}
+
+/* ---------- App icon (iOS shape) ---------- */
+.app-icon {
+  display: block;
+  flex: none;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  border-radius: 22.37%;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(15, 30, 77, 0.12);
+}
+.app-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.site-nav a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.site-nav a[aria-current='page'] {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+.header-cta {
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 17px;
+  padding: 12px 26px;
+  border-radius: 999px;
+}
+
+/* ---------- Sections + fade-overlap technique ---------- */
+.sec {
+  position: relative;
+  margin-top: calc(var(--fade) * -1);
+  padding: 250px var(--gutter) 110px;
+}
+.sec-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(transparent, #000 var(--fade));
+  mask-image: linear-gradient(transparent, #000 var(--fade));
+}
+.sec-inner {
+  position: relative;
+  z-index: 2;
+}
+.deco {
+  position: absolute;
+}
+.cloud {
+  position: absolute;
+  border-radius: 999px;
+  background: #fff;
+  opacity: 0.7;
+}
+.dot {
+  position: absolute;
+  border-radius: 50%;
+  background: #fff;
+}
+.hill {
+  position: absolute;
+  bottom: 0;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  padding: 70px var(--gutter) 0;
+}
+.hero .sec-bg {
+  -webkit-mask-image: none;
+  mask-image: none;
+  background: linear-gradient(var(--sky), var(--sky-light));
+}
+.hero-copy {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+.hero h1 {
+  margin: 0;
+  font-size: clamp(52px, 8.5vw, 96px);
+  line-height: 1;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+}
+.hero-lede {
+  margin: 0;
+  max-width: 640px;
+  font-size: clamp(19px, 2.2vw, 24px);
+  line-height: 1.45;
+  color: var(--lede);
+}
+.hero-note {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--lede);
+}
+.hero-stage {
+  max-width: 1000px;
+  margin: 56px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 24px;
+}
+.note-card {
+  flex: 1 1 240px;
+  max-width: 300px;
+  background: #fff;
+  border-radius: 26px;
+  padding: 20px 22px;
+  box-shadow: 0 18px 40px rgba(15, 30, 77, 0.18);
+}
+.note-kicker {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+}
+.note-title {
+  margin-top: 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.note-body {
+  font-size: 17px;
+  line-height: 1.4;
+  color: var(--body);
+}
+.note-left {
+  margin-bottom: 60px;
+}
+.note-right {
+  margin-bottom: 200px;
+}
+.hero-phone {
+  margin-bottom: -90px;
+}
+
+/* ---------- Feature rows ---------- */
+.feature {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px;
+  align-items: center;
+  justify-content: center;
+}
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+.feature-copy {
+  flex: 1 1 380px;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.feature-media {
+  flex: 0 1 420px;
+  display: flex;
+  justify-content: center;
+}
+.eyebrow {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--eyebrow);
+}
+.feature h2,
+.faq h2 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 56px);
+  line-height: 1.04;
+  font-weight: 800;
+  color: var(--ink);
+}
+.feature p {
+  margin: 0;
+  font-size: clamp(18px, 1.8vw, 21px);
+  line-height: 1.5;
+  color: #24345f;
+}
+.on-dark h2 {
+  color: #fff;
+}
+
+/* ---------- Centered sections ---------- */
+.center {
+  text-align: center;
+}
+.big-h2 {
+  margin: 0 auto;
+  max-width: 800px;
+  font-size: clamp(42px, 5.8vw, 64px);
+  line-height: 1.04;
+  font-weight: 800;
+  color: var(--ink);
+}
+.center-lede {
+  margin: 18px auto 0;
+  max-width: 640px;
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.5;
+  color: var(--lede);
+}
+.trio {
+  margin: 56px auto 0;
+  max-width: 1100px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+  justify-content: center;
+  align-items: flex-start;
+}
+.duo {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.faq h2 {
+  margin-bottom: 12px;
+  text-align: center;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.faq-list details {
+  background: #fff;
+  border-radius: 22px;
+  padding: 26px 30px;
+  box-shadow: 0 6px 0 #d5e6f7;
+}
+.faq-list summary {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+.faq-list summary::after {
+  content: '+';
+  color: var(--blue);
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+.faq-list details[open] summary::after {
+  transform: rotate(45deg);
+}
+.faq-list .answer {
+  margin-top: 8px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--body);
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+  text-align: center;
+}
+.cta h2 {
+  max-width: 760px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--ink);
+  color: #fff;
+  padding: 36px var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  font-size: 17px;
+}
+.site-footer .logo {
+  color: #fff;
+  font-size: 24px;
+}
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+.site-footer a {
+  color: #fff;
+}
+
+
+/* ---------- Small screens ---------- */
+@media (max-width: 760px) {
+  .sec {
+    padding-top: 200px;
+    padding-bottom: 90px;
+  }
+  .feature {
+    gap: 40px;
+  }
+  .feature-copy {
+    flex-basis: 100%;
+  }
+  .hero-stage .note-card {
+    display: none;
+  }
+  /* Smaller overlap than desktop so the phone doesn't cover the next section's heading. */
+  .hero-stage .ph {
+    margin-bottom: -30px !important;
+  }
+  .ph {
+    border-radius: 40px;
+  }
+  .trio {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin-left: calc(var(--gutter) * -1);
+    margin-right: calc(var(--gutter) * -1);
+    padding: 0 var(--gutter) 40px;
+    gap: 20px;
+    scrollbar-width: none;
+  }
+  .trio .ph {
+    width: 240px !important;
+    margin-top: 0 !important;
+    scroll-snap-align: center;
+  }
+  .duo .ph {
+    width: 46% !important;
+    min-width: 0;
+    border-width: 6px;
+    border-radius: 30px;
+  }
+  .site-nav {
+    order: 3;
+    width: 100%;
+    gap: 20px;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,58 @@
+---
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import Phone from '../../components/Phone.astro';
+import { features } from '../../data/features';
+import { LOOSE_EXTRA } from '../../data/loose';
+import routines from '../../data/routines.json';
+import sections from '../../data/routine-sections.json';
+const gym = sections.find((s) => s.id === 'gym-recovery')!;
+import stretches from '../../data/stretches.json';
+---
+
+<ContentLayout
+  title="Loose features: Plan, custom routines and Looseness Score"
+  description="What Loose does: a Plan for your training days, daily recommended routines, custom routines, a Looseness Score, a routine library and a stretch library."
+  h1="Loose features"
+  answer={`Loose turns your training plan into short stretching routines. Its main features are the Plan, daily recommendations, custom routines and the Looseness Score, plus ${routines.length} routines and ${stretches.length} stretches.`}
+  eyebrow="Features"
+  crumbs={[{ label: 'Features', href: '/features/' }]}
+  related={[
+    { href: '/how-it-works/', label: 'How Loose works' },
+    { href: '/routines/', label: 'Routines' },
+    { href: '/stretches/', label: 'Stretches' },
+    { href: '/faq/', label: 'FAQ' },
+  ]}
+  wide
+>
+  <section class="block">
+    <h2>Main features</h2>
+    <div class="card-grid">
+      {
+        features.map((f) => (
+          <article class="card linked">
+            <Phone src={f.screens[0].src} alt={f.screens[0].alt} width={180} style="margin:0 auto 10px" />
+            <h3>
+              <a href={`/features/${f.slug}/`}>{f.name}</a>
+            </h3>
+            <p>{f.description}</p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Also in Loose</h2>
+    <ul>
+      <li>
+        {routines.length} routines in {sections.length} sections, including {gym.routines.length} for training days (push, pull,
+        lower body, chest and triceps, back and biceps) at three levels. <a href="/routines/">See all routines</a>.
+      </li>
+      <li>{stretches.length} stretches with a timer for each. <a href="/stretches/">See stretches</a>.</li>
+      <li>Browse by area and categories such as {LOOSE_EXTRA.categories.join(', ')}.</li>
+      <li>{LOOSE_EXTRA.weeklyRotation}.</li>
+      <li>{LOOSE_EXTRA.widget}.</li>
+      <li>Reminders: a daily reminder, a nudge when a planned workout ends and a streak alert.</li>
+    </ul>
+  </section>
+</ContentLayout>

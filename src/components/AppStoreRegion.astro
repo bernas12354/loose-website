@@ -1,0 +1,41 @@
+---
+// Sends visitors to the App Store page of their own country. Every App Store link keeps the
+// generic href (https://apps.apple.com/app/id…) in the HTML, which is what works without
+// JavaScript and what crawlers and AI tools read. In the browser, this tiny inline script finds
+// every link with exactly that href (badges, header button, links inside blog posts) and adds the
+// country from the first browser language tag that has a valid App Store region:
+//   pt-PT → /pt/, en-GB → /gb/, en-US → /us/, pt-BR → /br/; "en" (no region) → unchanged.
+// No external requests, no cookies, no storage, no tracking.
+import { SITE } from '../consts';
+
+// App Store storefront country codes (ISO 3166-1 alpha-2, lowercase).
+const STOREFRONTS =
+  'ae ag ai al am ao ar at au az ba bb be bf bg bh bj bm bn bo br bs bt bw by bz ca cd cg ch ci cl cm cn co cr cv cy cz de dk dm do dz ec ee eg es fi fj fm fr ga gb gd ge gh gm gr gt gw gy hk hn hr hu id ie il in iq is it jm jo jp ke kg kh kn kr kw ky kz la lb lc lk lr lt lu lv ly ma md me mg mk ml mm mn mo mr ms mt mu mv mw mx my mz na ne ng ni nl no np nr nz om pa pe pg ph pk pl pt pw py qa ro rs ru rw sa sb sc se sg si sk sl sn sr st sv sz tc td th tj tm tn to tr tt tw tz ua ug us uy uz vc ve vg vn vu xk ye za zm zw';
+---
+
+<script is:inline define:vars={{ generic: SITE.appStoreUrl, appId: SITE.appStoreId, storefronts: STOREFRONTS }}>
+  (function () {
+    try {
+      var valid = storefronts.split(' ');
+      var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+      var country = null;
+      for (var i = 0; i < langs.length && !country; i++) {
+        // Region = a 2-letter subtag after the language (skips scripts like "Hant" and numeric "419").
+        var parts = String(langs[i]).split(/[-_]/);
+        for (var j = 1; j < parts.length; j++) {
+          var p = parts[j].toLowerCase();
+          if (/^[a-z]{2}$/.test(p)) {
+            if (valid.indexOf(p) !== -1) country = p;
+            break;
+          }
+        }
+      }
+      if (!country) return;
+      var localized = 'https://apps.apple.com/' + country + '/app/id' + appId;
+      var links = document.querySelectorAll('a[href="' + generic + '"]');
+      for (var k = 0; k < links.length; k++) links[k].setAttribute('href', localized);
+    } catch (e) {
+      /* keep the generic link */
+    }
+  })();
+</script>

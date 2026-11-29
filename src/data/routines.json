@@ -1,0 +1,3844 @@
+[
+  {
+    "slug": "push-day",
+    "name": "Push day",
+    "sections": [
+      "gym-recovery"
+    ],
+    "kind": "levels",
+    "appSection": "push-day",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Arm circles",
+            "slug": "arm-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Sleeper stretch",
+            "slug": "sleeper-stretch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 30,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 14,
+        "exercises": [
+          {
+            "name": "Arm circles",
+            "slug": "arm-circles",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Sleeper stretch",
+            "slug": "sleeper-stretch",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Diver",
+            "slug": "diver",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Bow pose",
+            "slug": "bow-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener arms wide",
+            "slug": "chest-opener-arms-wide",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pull-day",
+    "name": "Pull day",
+    "sections": [
+      "gym-recovery"
+    ],
+    "kind": "levels",
+    "appSection": "pull-day",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 30,
+            "rotates": true
+          },
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 30,
+            "rotates": true
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 30,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 6,
+        "exercises": [
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 30,
+            "rotates": true
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 30,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 12,
+        "exercises": [
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Diver",
+            "slug": "diver",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Superman",
+            "slug": "superman",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "leg-day",
+    "name": "Lower body (leg day)",
+    "sections": [
+      "gym-recovery",
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "lower-body",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Standing quad stretch",
+            "slug": "standing-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Hip flexor",
+            "slug": "hip-flexor",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Butterfly",
+            "slug": "butterfly",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Hip circles",
+            "slug": "hip-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Hip flexor",
+            "slug": "hip-flexor",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "90/90",
+            "slug": "90-90",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Wide leg bend",
+            "slug": "wide-leg-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lying hamstring stretch",
+            "slug": "lying-hamstring-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Thunderbolt",
+            "slug": "thunderbolt",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Standing quad stretch",
+            "slug": "standing-quad-stretch",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 12,
+        "exercises": [
+          {
+            "name": "Hip circles",
+            "slug": "hip-circles",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lizard pose",
+            "slug": "lizard-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Wide leg bend",
+            "slug": "wide-leg-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Thunderbolt",
+            "slug": "thunderbolt",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Deep squat hold",
+            "slug": "deep-squat-hold",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Single-leg deadlift stretch",
+            "slug": "single-leg-deadlift-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Frog stretch",
+            "slug": "frog-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Lunge",
+            "slug": "lunge",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Hero pose",
+            "slug": "hero-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Standing hamstrings",
+            "slug": "standing-hamstrings",
+            "duration": 30,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chest-and-triceps",
+    "name": "Chest and triceps",
+    "sections": [
+      "gym-recovery"
+    ],
+    "kind": "levels",
+    "appSection": "chest-triceps",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Arm circles",
+            "slug": "arm-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 10,
+        "exercises": [
+          {
+            "name": "Bow pose",
+            "slug": "bow-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Diver",
+            "slug": "diver",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "back-and-biceps",
+    "name": "Back and biceps",
+    "sections": [
+      "gym-recovery"
+    ],
+    "kind": "levels",
+    "appSection": "back-biceps",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 30,
+            "rotates": true
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 30,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 11,
+        "exercises": [
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hips",
+    "name": "Hips",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "hips",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Lunge",
+            "slug": "lunge",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Butterfly",
+            "slug": "butterfly",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Hip circles",
+            "slug": "hip-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Hip flexor",
+            "slug": "hip-flexor",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "90/90",
+            "slug": "90-90",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Deep squat hold",
+            "slug": "deep-squat-hold",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Frog stretch",
+            "slug": "frog-stretch",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Lying butterfly",
+            "slug": "lying-butterfly",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Wide leg bend",
+            "slug": "wide-leg-bend",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 12,
+        "exercises": [
+          {
+            "name": "Lizard pose",
+            "slug": "lizard-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lunge",
+            "slug": "lunge",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Hip flexor",
+            "slug": "hip-flexor",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "90/90",
+            "slug": "90-90",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Frog stretch",
+            "slug": "frog-stretch",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Single-leg deadlift stretch",
+            "slug": "single-leg-deadlift-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Butterfly",
+            "slug": "butterfly",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Passive wide leg fold",
+            "slug": "passive-wide-leg-fold",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Happy Baby",
+            "slug": "happy-baby",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lying butterfly",
+            "slug": "lying-butterfly",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Hip circles",
+            "slug": "hip-circles",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hamstrings",
+    "name": "Hamstrings",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "hamstrings",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Standing hamstrings",
+            "slug": "standing-hamstrings",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling quad stretch",
+            "slug": "kneeling-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Single-leg deadlift stretch",
+            "slug": "single-leg-deadlift-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Wide leg bend",
+            "slug": "wide-leg-bend",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Standing hamstrings",
+            "slug": "standing-hamstrings",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 13,
+        "exercises": [
+          {
+            "name": "Deep squat hold",
+            "slug": "deep-squat-hold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Single-leg deadlift stretch",
+            "slug": "single-leg-deadlift-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wide leg bend",
+            "slug": "wide-leg-bend",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Passive wide leg fold",
+            "slug": "passive-wide-leg-fold",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Lying hamstring stretch",
+            "slug": "lying-hamstring-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Straight legs against the wall",
+            "slug": "straight-legs-against-the-wall",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling quad stretch",
+            "slug": "kneeling-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lizard pose",
+            "slug": "lizard-pose",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "quadriceps",
+    "name": "Quadriceps",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "quadriceps",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Standing quad stretch",
+            "slug": "standing-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling quad stretch",
+            "slug": "kneeling-quad-stretch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Side-lying quad stretch",
+            "slug": "side-lying-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Thunderbolt",
+            "slug": "thunderbolt",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lunge",
+            "slug": "lunge",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling quad stretch",
+            "slug": "kneeling-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Standing quad stretch",
+            "slug": "standing-quad-stretch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Side-lying quad stretch",
+            "slug": "side-lying-quad-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Single leg fold",
+            "slug": "single-leg-fold",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Thunderbolt",
+            "slug": "thunderbolt",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Reclining hero pose",
+            "slug": "reclining-hero-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 12,
+        "exercises": [
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Hero pose",
+            "slug": "hero-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Soft bow pose",
+            "slug": "soft-bow-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Thunderbolt",
+            "slug": "thunderbolt",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Standing quad stretch",
+            "slug": "standing-quad-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Camel pose",
+            "slug": "camel-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Reclining hero pose",
+            "slug": "reclining-hero-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling quad stretch",
+            "slug": "kneeling-quad-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Lunge",
+            "slug": "lunge",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Side-lying quad stretch",
+            "slug": "side-lying-quad-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "back",
+    "name": "Back",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "back",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 6,
+        "exercises": [
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side-lying quad stretch",
+            "slug": "side-lying-quad-stretch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Superman",
+            "slug": "superman",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 13,
+        "exercises": [
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Reverse lunge",
+            "slug": "reverse-lunge",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Superman",
+            "slug": "superman",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Bridge",
+            "slug": "bridge",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Lizard pose",
+            "slug": "lizard-pose",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shoulders",
+    "name": "Shoulders",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "shoulders",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 3,
+        "exercises": [
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Shoulder rolls",
+            "slug": "shoulder-rolls",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Arm circles",
+            "slug": "arm-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Sleeper stretch",
+            "slug": "sleeper-stretch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 14,
+        "exercises": [
+          {
+            "name": "Arm circles",
+            "slug": "arm-circles",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Sleeper stretch",
+            "slug": "sleeper-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Diver",
+            "slug": "diver",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Shoulder rolls",
+            "slug": "shoulder-rolls",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener arms wide",
+            "slug": "chest-opener-arms-wide",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "chest",
+    "name": "Chest",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "chest",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Arm circles",
+            "slug": "arm-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Hero pose",
+            "slug": "hero-pose",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 9,
+        "exercises": [
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Door Stretch",
+            "slug": "door-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Bridge",
+            "slug": "bridge",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Camel pose",
+            "slug": "camel-pose",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Bow pose",
+            "slug": "bow-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "core",
+    "name": "Core",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "core",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Passive wide leg fold",
+            "slug": "passive-wide-leg-fold",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Hip circles",
+            "slug": "hip-circles",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Bridge",
+            "slug": "bridge",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Downward dog",
+            "slug": "downward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Camel pose",
+            "slug": "camel-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Superman",
+            "slug": "superman",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 11,
+        "exercises": [
+          {
+            "name": "Hip circles",
+            "slug": "hip-circles",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Passive wide leg fold",
+            "slug": "passive-wide-leg-fold",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Camel pose",
+            "slug": "camel-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Bridge",
+            "slug": "bridge",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Bow pose",
+            "slug": "bow-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Kneeling side bend",
+            "slug": "kneeling-side-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Superman",
+            "slug": "superman",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "upper-body",
+    "name": "Upper body",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "upper-body",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Chest opener arms wide",
+            "slug": "chest-opener-arms-wide",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 6,
+        "exercises": [
+          {
+            "name": "Shoulder rolls",
+            "slug": "shoulder-rolls",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 30,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 13,
+        "exercises": [
+          {
+            "name": "Shoulder rolls",
+            "slug": "shoulder-rolls",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm against the wall",
+            "slug": "arm-against-the-wall",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Overhead tricep",
+            "slug": "overhead-tricep",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Diver",
+            "slug": "diver",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Diver chest out",
+            "slug": "diver-chest-out",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Upward salute",
+            "slug": "upward-salute",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Arm cross body",
+            "slug": "arm-cross-body",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated upper body twist",
+            "slug": "seated-upper-body-twist",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated chest",
+            "slug": "seated-chest",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "full-body",
+    "name": "Full body",
+    "sections": [
+      "browse-by-area"
+    ],
+    "kind": "levels",
+    "appSection": "full-body",
+    "levels": [
+      {
+        "level": "Beginner",
+        "minutes": 4,
+        "exercises": [
+          {
+            "name": "Child's Pose",
+            "slug": "childs-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cat-Cow Flow",
+            "slug": "cat-cow-flow",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Chest opener",
+            "slug": "chest-opener",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Butterfly",
+            "slug": "butterfly",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Knee to chest",
+            "slug": "knee-to-chest",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Intermediate",
+        "minutes": 7,
+        "exercises": [
+          {
+            "name": "Superman",
+            "slug": "superman",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Pigeon pose",
+            "slug": "pigeon-pose",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Hip flexor",
+            "slug": "hip-flexor",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Side bend",
+            "slug": "side-bend",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Passive wide leg fold",
+            "slug": "passive-wide-leg-fold",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Cow face",
+            "slug": "cow-face",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Supine spinal twist",
+            "slug": "supine-spinal-twist",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Bridge",
+            "slug": "bridge",
+            "duration": 40,
+            "rotates": false
+          },
+          {
+            "name": "Frog stretch",
+            "slug": "frog-stretch",
+            "duration": 40,
+            "rotates": true
+          },
+          {
+            "name": "Standing hamstrings",
+            "slug": "standing-hamstrings",
+            "duration": 40,
+            "rotates": false
+          }
+        ]
+      },
+      {
+        "level": "Advanced",
+        "minutes": 16,
+        "exercises": [
+          {
+            "name": "Bow pose",
+            "slug": "bow-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Camel pose",
+            "slug": "camel-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Soft bow pose",
+            "slug": "soft-bow-pose",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Single-leg deadlift stretch",
+            "slug": "single-leg-deadlift-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Seated forward fold",
+            "slug": "seated-forward-fold",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Side lunge",
+            "slug": "side-lunge",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Lizard pose",
+            "slug": "lizard-pose",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Toe touch",
+            "slug": "toe-touch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Butterfly",
+            "slug": "butterfly",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Plow",
+            "slug": "plow",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Wide leg bend",
+            "slug": "wide-leg-bend",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Upward dog",
+            "slug": "upward-dog",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Wall dog",
+            "slug": "wall-dog",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Sleeper stretch",
+            "slug": "sleeper-stretch",
+            "duration": 60,
+            "rotates": false
+          },
+          {
+            "name": "Straight legs against the wall",
+            "slug": "straight-legs-against-the-wall",
+            "duration": 60,
+            "rotates": true
+          },
+          {
+            "name": "Hero pose",
+            "slug": "hero-pose",
+            "duration": 60,
+            "rotates": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "wake-up",
+    "name": "Wake Up",
+    "sections": [
+      "daily"
+    ],
+    "kind": "fixed",
+    "appId": "wake-up",
+    "minutes": 5,
+    "exercises": [
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 30
+      },
+      {
+        "name": "Knee to chest",
+        "slug": "knee-to-chest",
+        "duration": 30
+      },
+      {
+        "name": "Supine spinal twist",
+        "slug": "supine-spinal-twist",
+        "duration": 40
+      },
+      {
+        "name": "Lying butterfly",
+        "slug": "lying-butterfly",
+        "duration": 30
+      },
+      {
+        "name": "Shoulder rolls",
+        "slug": "shoulder-rolls",
+        "duration": 30
+      },
+      {
+        "name": "Chest opener",
+        "slug": "chest-opener",
+        "duration": 40
+      },
+      {
+        "name": "Neck rotation",
+        "slug": "neck-rotation",
+        "duration": 30
+      },
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "daily-stretch",
+    "name": "Daily Stretch",
+    "minutes": 7,
+    "approxStretches": 10,
+    "sections": [
+      "daily"
+    ],
+    "kind": "daily"
+  },
+  {
+    "slug": "before-bed",
+    "name": "Before Bed",
+    "sections": [
+      "daily"
+    ],
+    "kind": "fixed",
+    "appId": "before-sleep",
+    "minutes": 10,
+    "exercises": [
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 60
+      },
+      {
+        "name": "Side-lying quad stretch",
+        "slug": "side-lying-quad-stretch",
+        "duration": 60
+      },
+      {
+        "name": "Knee to chest",
+        "slug": "knee-to-chest",
+        "duration": 60
+      },
+      {
+        "name": "Lying butterfly",
+        "slug": "lying-butterfly",
+        "duration": 60
+      },
+      {
+        "name": "Supine spinal twist",
+        "slug": "supine-spinal-twist",
+        "duration": 60
+      },
+      {
+        "name": "Straight legs against the wall",
+        "slug": "straight-legs-against-the-wall",
+        "duration": 60
+      },
+      {
+        "name": "Bridge",
+        "slug": "bridge",
+        "duration": 60
+      },
+      {
+        "name": "Lying hamstring stretch",
+        "slug": "lying-hamstring-stretch",
+        "duration": 60
+      },
+      {
+        "name": "Frog stretch",
+        "slug": "frog-stretch",
+        "duration": 60
+      },
+      {
+        "name": "Upward dog",
+        "slug": "upward-dog",
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "slug": "pelvic-tilt",
+    "name": "Pelvic Tilt",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "pelvic-tilt",
+    "minutes": 7,
+    "exercises": [
+      {
+        "name": "Bridge",
+        "slug": "bridge",
+        "duration": 40
+      },
+      {
+        "name": "Knee to chest",
+        "slug": "knee-to-chest",
+        "duration": 40
+      },
+      {
+        "name": "Single Knee to Chest",
+        "slug": "single-knee-to-chest",
+        "duration": 40
+      },
+      {
+        "name": "Side-lying quad stretch",
+        "slug": "side-lying-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Lunge",
+        "slug": "lunge",
+        "duration": 40
+      },
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 40
+      },
+      {
+        "name": "Butterfly",
+        "slug": "butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Pelvic Tilt Press",
+        "slug": "pelvic-tilt-press",
+        "duration": 40
+      },
+      {
+        "name": "Bridge",
+        "slug": "bridge",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "tech-neck",
+    "name": "Tech Neck",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "tech-neck",
+    "minutes": 7,
+    "exercises": [
+      {
+        "name": "Chin Retractions",
+        "slug": "chin-retractions",
+        "duration": 40
+      },
+      {
+        "name": "Wall Pecs",
+        "slug": "wall-pecs",
+        "duration": 40
+      },
+      {
+        "name": "Upward salute",
+        "slug": "upward-salute",
+        "duration": 40
+      },
+      {
+        "name": "Chin Retractions",
+        "slug": "chin-retractions",
+        "duration": 40
+      },
+      {
+        "name": "Door Stretch",
+        "slug": "door-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Arm cross body",
+        "slug": "arm-cross-body",
+        "duration": 40
+      },
+      {
+        "name": "Diver chest out",
+        "slug": "diver-chest-out",
+        "duration": 40
+      },
+      {
+        "name": "Chin Retractions",
+        "slug": "chin-retractions",
+        "duration": 40
+      },
+      {
+        "name": "Wall dog",
+        "slug": "wall-dog",
+        "duration": 40
+      },
+      {
+        "name": "Neck rotation",
+        "slug": "neck-rotation",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "splits-1",
+    "name": "Splits 1",
+    "group": "Splits",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "splits-1",
+    "minutes": 4,
+    "exercises": [
+      {
+        "name": "Lunge",
+        "slug": "lunge",
+        "duration": 40
+      },
+      {
+        "name": "Reverse lunge",
+        "slug": "reverse-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Lizard pose",
+        "slug": "lizard-pose",
+        "duration": 40
+      },
+      {
+        "name": "Seated forward fold",
+        "slug": "seated-forward-fold",
+        "duration": 40
+      },
+      {
+        "name": "Side-lying quad stretch",
+        "slug": "side-lying-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Single leg fold",
+        "slug": "single-leg-fold",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "splits-2",
+    "name": "Splits 2",
+    "group": "Splits",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "splits-2",
+    "minutes": 7,
+    "exercises": [
+      {
+        "name": "Toe touch",
+        "slug": "toe-touch",
+        "duration": 40
+      },
+      {
+        "name": "Wide leg bend",
+        "slug": "wide-leg-bend",
+        "duration": 40
+      },
+      {
+        "name": "Lunge",
+        "slug": "lunge",
+        "duration": 40
+      },
+      {
+        "name": "Reverse lunge",
+        "slug": "reverse-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Kneeling quad stretch",
+        "slug": "kneeling-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Lizard pose",
+        "slug": "lizard-pose",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Seated forward fold",
+        "slug": "seated-forward-fold",
+        "duration": 40
+      },
+      {
+        "name": "Side-lying quad stretch",
+        "slug": "side-lying-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Single leg fold",
+        "slug": "single-leg-fold",
+        "duration": 40
+      },
+      {
+        "name": "Front Split",
+        "slug": "front-split",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "splits-3",
+    "name": "Splits 3",
+    "group": "Splits",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "splits-3",
+    "minutes": 10,
+    "exercises": [
+      {
+        "name": "Seated forward fold",
+        "slug": "seated-forward-fold",
+        "duration": 40
+      },
+      {
+        "name": "Standing quad stretch",
+        "slug": "standing-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Wide leg bend",
+        "slug": "wide-leg-bend",
+        "duration": 40
+      },
+      {
+        "name": "Lunge",
+        "slug": "lunge",
+        "duration": 40
+      },
+      {
+        "name": "Side lunge",
+        "slug": "side-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Passive wide leg fold",
+        "slug": "passive-wide-leg-fold",
+        "duration": 40
+      },
+      {
+        "name": "Reverse lunge",
+        "slug": "reverse-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Kneeling quad stretch",
+        "slug": "kneeling-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Lizard pose",
+        "slug": "lizard-pose",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Seated forward fold",
+        "slug": "seated-forward-fold",
+        "duration": 40
+      },
+      {
+        "name": "Side-lying quad stretch",
+        "slug": "side-lying-quad-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Single leg fold",
+        "slug": "single-leg-fold",
+        "duration": 40
+      },
+      {
+        "name": "Front Split",
+        "slug": "front-split",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "pelvic-floor-1",
+    "name": "Pelvic Floor 1",
+    "group": "Pelvic Floor",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "pelvic-floor-1",
+    "minutes": 5,
+    "exercises": [
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 40
+      },
+      {
+        "name": "Upward dog",
+        "slug": "upward-dog",
+        "duration": 40
+      },
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 40
+      },
+      {
+        "name": "Butterfly",
+        "slug": "butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Knee to chest",
+        "slug": "knee-to-chest",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Lying butterfly",
+        "slug": "lying-butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Happy Baby",
+        "slug": "happy-baby",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "pelvic-floor-2",
+    "name": "Pelvic Floor 2",
+    "group": "Pelvic Floor",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "pelvic-floor-2",
+    "minutes": 10,
+    "exercises": [
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 40
+      },
+      {
+        "name": "Upward dog",
+        "slug": "upward-dog",
+        "duration": 40
+      },
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 40
+      },
+      {
+        "name": "Butterfly",
+        "slug": "butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Knee to chest",
+        "slug": "knee-to-chest",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Lying butterfly",
+        "slug": "lying-butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Happy Baby",
+        "slug": "happy-baby",
+        "duration": 40
+      },
+      {
+        "name": "Upward salute",
+        "slug": "upward-salute",
+        "duration": 40
+      },
+      {
+        "name": "Wide leg bend",
+        "slug": "wide-leg-bend",
+        "duration": 40
+      },
+      {
+        "name": "Lunge",
+        "slug": "lunge",
+        "duration": 40
+      },
+      {
+        "name": "Reverse lunge",
+        "slug": "reverse-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Frog stretch",
+        "slug": "frog-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Bridge",
+        "slug": "bridge",
+        "duration": 40
+      },
+      {
+        "name": "Supine spinal twist",
+        "slug": "supine-spinal-twist",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "pelvic-floor-3",
+    "name": "Pelvic Floor 3",
+    "group": "Pelvic Floor",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "pelvic-floor-3",
+    "minutes": 15,
+    "exercises": [
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 40
+      },
+      {
+        "name": "Upward dog",
+        "slug": "upward-dog",
+        "duration": 40
+      },
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 40
+      },
+      {
+        "name": "Butterfly",
+        "slug": "butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Knee to chest",
+        "slug": "knee-to-chest",
+        "duration": 40
+      },
+      {
+        "name": "Pigeon pose",
+        "slug": "pigeon-pose",
+        "duration": 40
+      },
+      {
+        "name": "Lying butterfly",
+        "slug": "lying-butterfly",
+        "duration": 40
+      },
+      {
+        "name": "Happy Baby",
+        "slug": "happy-baby",
+        "duration": 40
+      },
+      {
+        "name": "Upward salute",
+        "slug": "upward-salute",
+        "duration": 40
+      },
+      {
+        "name": "Wide leg bend",
+        "slug": "wide-leg-bend",
+        "duration": 40
+      },
+      {
+        "name": "Lunge",
+        "slug": "lunge",
+        "duration": 40
+      },
+      {
+        "name": "Reverse lunge",
+        "slug": "reverse-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Frog stretch",
+        "slug": "frog-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Bridge",
+        "slug": "bridge",
+        "duration": 40
+      },
+      {
+        "name": "Supine spinal twist",
+        "slug": "supine-spinal-twist",
+        "duration": 40
+      },
+      {
+        "name": "Hip circles",
+        "slug": "hip-circles",
+        "duration": 40
+      },
+      {
+        "name": "Toe touch",
+        "slug": "toe-touch",
+        "duration": 40
+      },
+      {
+        "name": "Diver chest out",
+        "slug": "diver-chest-out",
+        "duration": 40
+      },
+      {
+        "name": "Side lunge",
+        "slug": "side-lunge",
+        "duration": 40
+      },
+      {
+        "name": "Deep squat hold",
+        "slug": "deep-squat-hold",
+        "duration": 40
+      },
+      {
+        "name": "Downward dog",
+        "slug": "downward-dog",
+        "duration": 40
+      },
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "back-posture-1",
+    "name": "Back Posture 1",
+    "group": "Posture Fix",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "back-posture-1",
+    "minutes": 5,
+    "exercises": [
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 40
+      },
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 40
+      },
+      {
+        "name": "Chest opener",
+        "slug": "chest-opener",
+        "duration": 40
+      },
+      {
+        "name": "Seated upper body twist",
+        "slug": "seated-upper-body-twist",
+        "duration": 40
+      },
+      {
+        "name": "Door Stretch",
+        "slug": "door-stretch",
+        "duration": 40
+      },
+      {
+        "name": "Hip flexor",
+        "slug": "hip-flexor",
+        "duration": 40
+      },
+      {
+        "name": "Cow face",
+        "slug": "cow-face",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "slug": "back-posture-2",
+    "name": "Back Posture 2",
+    "group": "Posture Fix",
+    "sections": [
+      "category"
+    ],
+    "kind": "fixed",
+    "appId": "back-posture-2",
+    "minutes": 10,
+    "exercises": [
+      {
+        "name": "Cat-Cow Flow",
+        "slug": "cat-cow-flow",
+        "duration": 45
+      },
+      {
+        "name": "Child's Pose",
+        "slug": "childs-pose",
+        "duration": 45
+      },
+      {
+        "name": "Chest opener",
+        "slug": "chest-opener",
+        "duration": 45
+      },
+      {
+        "name": "Chest opener arms wide",
+        "slug": "chest-opener-arms-wide",
+        "duration": 45
+      },
+      {
+        "name": "Seated upper body twist",
+        "slug": "seated-upper-body-twist",
+        "duration": 45
+      },
+      {
+        "name": "Supine spinal twist",
+        "slug": "supine-spinal-twist",
+        "duration": 45
+      },
+      {
+        "name": "Door Stretch",
+        "slug": "door-stretch",
+        "duration": 45
+      },
+      {
+        "name": "Hip flexor",
+        "slug": "hip-flexor",
+        "duration": 45
+      },
+      {
+        "name": "Standing Hip Flexor",
+        "slug": "standing-hip-flexor",
+        "duration": 45
+      },
+      {
+        "name": "Cow face",
+        "slug": "cow-face",
+        "duration": 45
+      },
+      {
+        "name": "Superman",
+        "slug": "superman",
+        "duration": 45
+      },
+      {
+        "name": "Bow pose",
+        "slug": "bow-pose",
+        "duration": 45
+      },
+      {
+        "name": "Camel pose",
+        "slug": "camel-pose",
+        "duration": 45
+      }
+    ]
+  }
+]

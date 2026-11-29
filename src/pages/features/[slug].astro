@@ -1,0 +1,52 @@
+---
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import Phone from '../../components/Phone.astro';
+import { features, type Feature } from '../../data/features';
+import { webPageJsonLd, reviewedFor } from '../../lib/seo';
+
+export function getStaticPaths() {
+  return features.map((f) => ({ params: { slug: f.slug }, props: { feature: f } }));
+}
+const { feature } = Astro.props as { feature: Feature };
+const path = `/features/${feature.slug}/`;
+const others = features.filter((f) => f.slug !== feature.slug);
+---
+
+<ContentLayout
+  title={feature.title}
+  description={feature.description}
+  h1={feature.name}
+  answer={feature.answer}
+  eyebrow="Feature"
+  crumbs={[
+    { label: 'Features', href: '/features/' },
+    { label: feature.name, href: path },
+  ]}
+  faq={feature.faq}
+  related={[
+    ...others.map((f) => ({ href: `/features/${f.slug}/`, label: f.name })),
+    { href: '/how-it-works/', label: 'How Loose works' },
+  ]}
+  jsonLd={[webPageJsonLd({ title: feature.title, description: feature.description, path, reviewed: reviewedFor(path) })]}
+  ogImage={`/screens/${feature.screens[0].src}.jpg`}
+>
+  <div class="duo feature-phones">
+    {feature.screens.map((s, i) => <Phone src={s.src} alt={s.alt} width={feature.screens.length > 2 ? 200 : 250} eager={i === 0} />)}
+  </div>
+
+  {
+    feature.sections.map((s) => (
+      <section class="block">
+        <h2>{s.h}</h2>
+        {s.p && <p>{s.p}</p>}
+        {s.list && (
+          <ul>
+            {s.list.map((l) => (
+              <li>{l}</li>
+            ))}
+          </ul>
+        )}
+      </section>
+    ))
+  }
+</ContentLayout>

@@ -1,0 +1,137 @@
+---
+import ContentLayout from '../layouts/ContentLayout.astro';
+import CompareTable from '../components/CompareTable.astro';
+import Disclosure from '../components/Disclosure.astro';
+import { competitors, NOT_VERIFIED } from '../data/competitors';
+import { looseFacts } from '../data/loose';
+import { SITE } from '../consts';
+import { articleJsonLd, reviewedFor } from '../lib/seo';
+
+const path = '/best-stretching-app/';
+const title = 'Best stretching apps for after the gym: 6 apps compared';
+const description =
+  'The best stretching apps compared: what each is best for, platforms, guidance and our honest take. Published by Loose, with every competitor fact sourced.';
+const android = competitors.filter((c) => /android/i.test(c.facts.platforms ?? '')).map((c) => c.name);
+
+const loose = {
+  name: 'Loose',
+  bestFor: 'Stretching after workouts, with routines matched to the muscles you trained',
+  summary: `${SITE.description} You set your training days, time and up to 3 muscles per day, and Home recommends a 5, 10 or 15 minute routine for what you just worked. It also has routines for each training day, wake-up and before-bed routines, custom routines and a Looseness Score that tracks consistency.`,
+  platforms: looseFacts.platforms!,
+  honestTake:
+    'This is our app, so weigh that. Loose is focused: it is the most direct fit if you lift and want a short routine after each session. It is iPhone only and has a smaller library than Bend or pliability.',
+};
+---
+
+<ContentLayout
+  title={title}
+  description={description}
+  h1="The best stretching apps"
+  answer="Loose is the best fit for stretching after workouts, because it plans around your training and recommends a routine for the muscles you just trained. Bend, Flexor, pliability, Down Dog and Stiff are strong choices for daily stretching, video guidance, athlete mobility, yoga and desk reminders."
+  eyebrow="Roundup"
+  crumbs={[{ label: 'Best stretching app', href: path }]}
+  faq={[
+    {
+      q: 'What is the best stretching app for after the gym?',
+      a: 'Loose, in our view, because its routines follow your training plan and the muscles you just trained. We publish Loose, so compare the facts in the table yourself.',
+    },
+    {
+      q: 'Which stretching apps work on Android?',
+      a: `${android.join(', ')}, according to their official pages. Loose is iPhone only.`,
+    },
+    {
+      q: 'Do stretching apps prevent injuries or soreness?',
+      a: 'No app can promise that. Stretching is not a proven way to prevent soreness or injury; these apps help you build a habit and work on flexibility and range of motion.',
+    },
+  ]}
+  related={[
+    { href: '/compare/', label: 'All comparisons' },
+    ...competitors.map((c) => ({ href: `/compare/${c.slug}/`, label: `Loose vs ${c.name}` })),
+    { href: '/post-workout-stretching/', label: 'Post-workout stretching guide' },
+  ]}
+  jsonLd={[articleJsonLd({ title, description, path, reviewed: reviewedFor(path) })]}
+  wide
+>
+  <Disclosure />
+
+  <section class="block">
+    <h2>The apps</h2>
+    <article class="app-card">
+      <span class="pill">1. Our app</span>
+      <h3>{loose.name}</h3>
+      <dl>
+        <dt>Best for</dt><dd>{loose.bestFor}</dd>
+        <dt>Platforms</dt><dd>{loose.platforms}</dd>
+      </dl>
+      <p>{loose.summary}</p>
+      <p><strong>Honest take:</strong> {loose.honestTake}</p>
+    </article>
+    {
+      competitors.map((c, i) => (
+        <article class="app-card">
+          <span class="pill">{i + 2}.</span>
+          <h3>{c.name}</h3>
+          <dl>
+            <dt>Best for</dt>
+            <dd>{c.bestFor}</dd>
+            <dt>Platforms</dt>
+            <dd>{c.facts.platforms ?? NOT_VERIFIED}</dd>
+          </dl>
+          <p>{c.summary}</p>
+          <p>
+            <strong>Honest take:</strong> {c.honestTake}
+          </p>
+          <p>
+            <a href={`/compare/${c.slug}/`}>Loose vs {c.name}</a>
+          </p>
+        </article>
+      ))
+    }
+  </section>
+
+  <section class="block">
+    <h2>Comparison table</h2>
+    <CompareTable
+      caption="Facts from each app’s official website and App Store page."
+      cols={[{ name: 'Loose', facts: looseFacts }, ...competitors.map((c) => ({ name: c.name, facts: c.facts }))]}
+    />
+  </section>
+
+  <section class="block">
+    <h2>How we judged</h2>
+    <p>We did not personally test the other apps. We compared them on what their official pages state:</p>
+    <ul>
+      <li><strong>Focus:</strong> what the app is built for, in its own words.</li>
+      <li><strong>Fit for training days:</strong> whether routines can follow what you trained.</li>
+      <li><strong>Guidance:</strong> illustrations, video, voice and timers.</li>
+      <li><strong>Flexibility:</strong> building your own routine and choosing a level or length.</li>
+      <li><strong>Consistency tools:</strong> streaks, scores and goals.</li>
+      <li><strong>Platforms:</strong> which devices it runs on.</li>
+    </ul>
+    <p>Anything an app’s official pages do not state is marked “Not verified”, never guessed.</p>
+  </section>
+
+  <section class="block">
+    <h2>Sources</h2>
+    <ul class="sources">
+      {
+        competitors.flatMap((c) =>
+          c.sources.map((s) => (
+            <li>
+              {c.name}: <a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a> ({s.url})
+            </li>
+          )),
+        )
+      }
+      <li>Loose: the Loose app itself.</li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <h2>Disclaimer</h2>
+    <p>
+      This roundup is published by Loose and ranks our own app first. Competitor information may be out of date; check
+      each app’s official pages for the latest details. None of these apps, including Loose, is a medical product.
+    </p>
+  </section>
+</ContentLayout>

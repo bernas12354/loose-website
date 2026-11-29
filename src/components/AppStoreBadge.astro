@@ -1,0 +1,27 @@
+---
+// Official Apple "Download on the App Store" badge, used unmodified (no recolor, no stretching).
+// Clear space around it is one quarter of its height, per Apple's guidelines.
+import { SITE } from '../consts';
+interface Props {
+  height?: number;
+}
+const { height = 54 } = Astro.props;
+const width = Math.round((height * 119.66407) / 40);
+---
+
+<a class="badge" href={SITE.appStoreUrl} style={`--h:${height}px`}>
+  <img src="/brand/app-store-badge.svg" alt="Download Loose on the App Store" width={width} height={height} />
+</a>
+
+<style>
+  .badge {
+    display: inline-block;
+    padding: calc(var(--h) / 4);
+    line-height: 0;
+  }
+  .badge img {
+    height: var(--h);
+    width: auto;
+    display: block;
+  }
+</style>

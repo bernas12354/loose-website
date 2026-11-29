@@ -1,0 +1,50 @@
+---
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import CompareTable from '../../components/CompareTable.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import LooseStrengths from '../../components/LooseStrengths.astro';
+import { competitors } from '../../data/competitors';
+import { looseFacts } from '../../data/loose';
+
+---
+
+<ContentLayout
+  title="Compare Loose with other stretching apps"
+  description="Loose compared with Bend, Flexor, pliability, Down Dog and Stiff on platforms, guidance, planning around workouts, custom routines and consistency tracking."
+  h1="Compare Loose with other stretching apps"
+  answer="Loose is built for gym-goers: it plans around your training days and recommends a 5, 10 or 15 minute routine for the muscles you just trained. Bend, Flexor, pliability, Down Dog and Stiff each focus on something different, compared fairly below."
+  eyebrow="Compare"
+  crumbs={[{ label: 'Compare', href: '/compare/' }]}
+  related={[
+    ...competitors.map((c) => ({ href: `/compare/${c.slug}/`, label: `Loose vs ${c.name}`, note: c.bestFor })),
+    { href: '/best-stretching-app/', label: 'Best stretching apps', note: 'Roundup with our honest take' },
+    { href: '/blog/best-stretching-apps-for-lifters/', label: 'Best stretching apps for lifters', note: 'On our blog' },
+  ]}
+  wide
+>
+  <Disclosure />
+
+  <section class="block">
+    <h2>At a glance</h2>
+    <CompareTable
+      caption="Facts from each app’s official website and App Store page."
+      cols={[{ name: 'Loose', facts: looseFacts }, ...competitors.map((c) => ({ name: c.name, facts: c.facts }))]}
+    />
+  </section>
+
+  <LooseStrengths />
+
+  <section class="block">
+    <h2>Pick a comparison</h2>
+    <div class="choice-grid">
+      {
+        competitors.map((c) => (
+          <a href={`/compare/${c.slug}/`}>
+            <strong>Loose vs {c.name}</strong>
+            <span>{c.bestFor}</span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</ContentLayout>

@@ -1,0 +1,78 @@
+---
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import stretches from '../../data/stretches.json';
+import StretchCard from '../../components/StretchCard.astro';
+
+// Data comes from the app repo via `npm run sync-stretches` (read-only); near duplicates are merged.
+// Coaching cues are not shown: they are in-app form cues and some read like health claims.
+
+// Every stretch has one of these three positions (assigned in scripts/sync-stretches.mjs).
+const groups = [
+  { id: 'standing', label: 'Standing' },
+  { id: 'seated', label: 'Seated' },
+  { id: 'floor', label: 'On the floor' },
+].map((g) => ({ ...g, items: stretches.filter((s) => s.position === g.id) }));
+const grouped = groups.reduce((t, g) => t + g.items.length, 0);
+if (grouped !== stretches.length) {
+  throw new Error(`${stretches.length - grouped} stretch(es) have no Standing/Seated/On the floor position. Fix scripts/sync-stretches.mjs.`);
+}
+const groupList = groups.map((g) => `${g.items.length} ${g.label.toLowerCase()}`).join(', ').replace(/, ([^,]*)$/, ' and $1');
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Stretches in the Loose app',
+    numberOfItems: stretches.length,
+    itemListElement: stretches.map((s, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: s.name,
+      url: `https://loosestretching.com/stretches/${s.slug}/`,
+    })),
+  },
+];
+---
+
+<ContentLayout
+  title={`Stretches: all ${stretches.length} stretches in the Loose app`}
+  description={`All ${stretches.length} stretches in the Loose iPhone app by position, with steps, body areas, timing and an easier version, for stretching after the gym or at home.`}
+  h1="Stretches"
+  answer={`Loose has ${stretches.length} stretches: ${groupList}. Each page shows how to do the stretch, the body areas it is used for, its default time in the app and an easier version.`}
+  eyebrow="Library"
+  crumbs={[{ label: 'Stretches', href: '/stretches/' }]}
+  related={[
+    { href: '/routines/', label: 'Stretching routines', note: 'Push, pull, lower body (leg day) and more' },
+    { href: '/post-workout-stretching/', label: 'Post-workout stretching', note: 'How to choose a routine' },
+    { href: '/how-it-works/', label: 'How Loose works' },
+  ]}
+  jsonLd={jsonLd}
+  wide
+>
+  <nav class="group-jump" aria-label="Jump to a position">
+    {
+      groups.map((g) => (
+        <a href={`#${g.id}`}>
+          {g.label} <span>({g.items.length})</span>
+        </a>
+      ))
+    }
+  </nav>
+
+  {
+    groups
+      .filter((g) => g.items.length)
+      .map((g, gi) => (
+        <section id={g.id} class="stretch-group">
+          <h2 class="group-title">
+            {g.label} <span class="meta" style="display:inline">({g.items.length})</span>
+          </h2>
+          <div class="stretch-grid">
+            {g.items.map((s, i) => (
+              <StretchCard stretch={s} eager={gi === 0 && i < 3} />
+            ))}
+          </div>
+        </section>
+      ))
+  }
+</ContentLayout>

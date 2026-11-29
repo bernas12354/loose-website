@@ -1,0 +1,49 @@
+---
+// A stretch card like the app: the circular illustration centred on top, then name, level,
+// duration and body areas. The circle has a fixed size and 1:1 ratio, so there is no layout shift.
+// The image files are already cropped to a circle by `npm run sync-stretches`.
+import type stretches from '../data/stretches.json';
+
+interface Props {
+  stretch: (typeof stretches)[number];
+  eager?: boolean;
+}
+const { stretch: s, eager = false } = Astro.props;
+const equipmentLabel: Record<string, string> = { wall: 'Needs a wall', doorway: 'Needs a doorway' };
+---
+
+<article class="stretch-card" id={s.slug}>
+  {
+    s.image && (
+      <div class="stretch-img">
+        <img
+          src={s.image.card.src}
+          srcset={`${s.image.card.src} ${s.image.card.width}w, ${s.image.detail.src} ${s.image.detail.width}w`}
+          sizes="220px"
+          width={s.image.card.width}
+          height={s.image.card.height}
+          alt={`Illustration of the ${s.name} stretch`}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding="async"
+        />
+      </div>
+    )
+  }
+  <div class="stretch-body">
+    <h3><a href={`/stretches/${s.slug}/`}>{s.name}</a></h3>
+    <div class="meta">
+      {s.level && <span>{s.level}</span>}
+      {s.defaultDuration && <span>{s.defaultDuration} s</span>}
+      {s.equipment && <span>{equipmentLabel[s.equipment]}</span>}
+    </div>
+    {
+      s.areas.length > 0 && (
+        <div class="chips">
+          {s.areas.map((a) => (
+            <span class="chip">{a}</span>
+          ))}
+        </div>
+      )
+    }
+  </div>
+</article>

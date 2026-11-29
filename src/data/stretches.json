@@ -1,0 +1,3093 @@
+[
+  {
+    "name": "90/90",
+    "slug": "90-90",
+    "cue": "Both hips at 90°, stay tall, breathe into the tightness each side",
+    "aliases": [],
+    "steps": [
+      "Sit with your front leg bent 90° in front and your back leg bent 90° to the side.",
+      "Sit tall with a straight spine, hands on the floor or front knee for support.",
+      "Hinge forward from your hips over your front leg, keeping your back flat.",
+      "Hold the stretch, then switch sides and repeat."
+    ],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      40
+    ],
+    "routines": [
+      "leg-day",
+      "hips"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/90-90-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/90-90-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/90-90.jpg",
+      "source": "90-90.png"
+    }
+  },
+  {
+    "name": "Arm against the wall",
+    "slug": "arm-against-the-wall",
+    "cue": "Arm on wall, rotate body away — feel the anterior shoulder release each side",
+    "aliases": [
+      "Arm on the wall"
+    ],
+    "steps": [
+      "Stand facing a wall and place one arm flat against it, elbow at shoulder height.",
+      "Step your opposite foot forward and rotate your body away from the wall.",
+      "Hold the stretch feeling it across your chest and front shoulder.",
+      "Switch sides and repeat."
+    ],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": "wall",
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "back-and-biceps",
+      "shoulders",
+      "chest",
+      "upper-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/arm-against-the-wall-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/arm-against-the-wall-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/arm-against-the-wall.jpg",
+      "source": "arm-against-the-wall.png"
+    }
+  },
+  {
+    "name": "Arm circles",
+    "slug": "arm-circles",
+    "cue": "Full arm circles each direction — wake the rotator cuff fully",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": 30,
+    "durationRange": [
+      30,
+      40
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "shoulders",
+      "chest"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/arm-circles-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/arm-circles-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/arm-circles.jpg",
+      "source": "arm-circles.png"
+    }
+  },
+  {
+    "name": "Arm cross body",
+    "slug": "arm-cross-body",
+    "cue": "Pull arm across chest at shoulder height — easy hold each side",
+    "aliases": [
+      "One arm hug"
+    ],
+    "steps": [
+      "Stand tall and bring one arm straight across your chest at shoulder height.",
+      "Use your opposite hand to gently pull the arm closer to your chest.",
+      "Hold the stretch feeling it in the back of your shoulder.",
+      "Switch sides and repeat."
+    ],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Chest & Triceps",
+      "Pull Day",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "pull-day",
+      "chest-and-triceps",
+      "back-and-biceps",
+      "shoulders",
+      "chest",
+      "upper-body",
+      "tech-neck"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/arm-cross-body-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/arm-cross-body-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/arm-cross-body.jpg",
+      "source": "arm-cross-body.png"
+    }
+  },
+  {
+    "name": "Bow pose",
+    "slug": "bow-pose",
+    "cue": "Reach back for both ankles, lift chest — full front body stretch",
+    "aliases": [],
+    "steps": [
+      "Lie face down on your mat with your arms along your sides.",
+      "Bend both knees and reach back to grab your ankles with both hands.",
+      "Inhale and lift your chest and thighs off the mat simultaneously.",
+      "Hold the position keeping your gaze forward and breathing steadily."
+    ],
+    "areas": [
+      "Chest",
+      "Core"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Advanced",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "chest",
+      "core",
+      "full-body",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/bow-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/bow-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/bow-pose.jpg",
+      "source": "Bow-pose.png"
+    }
+  },
+  {
+    "name": "Bridge",
+    "slug": "bridge",
+    "cue": "Hips high, squeeze glutes — core extended and activated",
+    "aliases": [
+      "Bridge pose"
+    ],
+    "steps": [
+      "Lie on your back with knees bent, feet flat on the mat hip-width apart.",
+      "Press your feet into the mat and lift your hips toward the ceiling.",
+      "Squeeze your glutes and keep your shoulders flat on the mat.",
+      "Hold the position breathing steadily, then slowly lower your hips back down."
+    ],
+    "areas": [
+      "Core"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "back",
+      "chest",
+      "core",
+      "full-body",
+      "before-bed",
+      "pelvic-tilt",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/bridge-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/bridge-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/bridge.jpg",
+      "source": "bridge-pose.png"
+    }
+  },
+  {
+    "name": "Butterfly",
+    "slug": "butterfly",
+    "cue": "Feet together, let knees drop naturally — no forcing",
+    "aliases": [],
+    "steps": [
+      "Sit tall on the mat and bring the soles of your feet together in front of you.",
+      "Hold your feet with both hands and let your knees drop out to the sides.",
+      "Gently press your knees toward the floor with your elbows.",
+      "Hold the stretch feeling it in your inner thighs and hips."
+    ],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "full-body",
+      "pelvic-tilt",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/butterfly-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/butterfly-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/butterfly.jpg",
+      "source": "Butterfly.png"
+    }
+  },
+  {
+    "name": "Camel pose",
+    "slug": "camel-pose",
+    "cue": "Reach back for heels, push hips forward — maximum abdominal length",
+    "aliases": [],
+    "steps": [
+      "Kneel on the mat with your knees hip-width apart and hands on your lower back.",
+      "Press your hips forward and slowly arch your back, leaning backward.",
+      "Reach your hands back to grab your heels, one at a time.",
+      "Hold the stretch keeping your hips pushed forward and breathing steadily."
+    ],
+    "areas": [
+      "Chest",
+      "Core",
+      "Hips",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "quadriceps",
+      "chest",
+      "core",
+      "full-body",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/camel-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/camel-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/camel-pose.jpg",
+      "source": "Camel-pose.png"
+    }
+  },
+  {
+    "name": "Cat-Cow Flow",
+    "slug": "cat-cow-flow",
+    "cue": "On all-fours, slow spinal wave — breathe in cow, breathe out cat",
+    "aliases": [],
+    "steps": [
+      "Start on all fours with your wrists under your shoulders and knees under your hips.",
+      "Inhale and drop your belly toward the mat, lifting your chest and tailbone up (cow).",
+      "Exhale and round your spine toward the ceiling, tucking your chin and pelvis (cat).",
+      "Flow smoothly between both positions at your own pace."
+    ],
+    "areas": [
+      "Back",
+      "Chest",
+      "Core"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      40
+    ],
+    "routines": [
+      "pull-day",
+      "back-and-biceps",
+      "back",
+      "chest",
+      "core",
+      "full-body",
+      "wake-up",
+      "pelvic-tilt",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/cat-cow-flow-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/cat-cow-flow-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/cat-cow-flow.jpg",
+      "source": "cat-cow-flow.png"
+    }
+  },
+  {
+    "name": "Chest opener",
+    "slug": "chest-opener",
+    "cue": "Arms wide, squeeze shoulder blades back — breathe into the full chest",
+    "aliases": [],
+    "steps": [
+      "Stand tall with your feet hip-width apart and interlace your fingers behind your head.",
+      "Pull your elbows back and squeeze your shoulder blades together.",
+      "Lift your chest and gently arch your upper back.",
+      "Hold the stretch breathing deeply into your chest."
+    ],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "shoulders",
+      "chest",
+      "upper-body",
+      "full-body",
+      "wake-up",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/chest-opener-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/chest-opener-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/chest-opener.jpg",
+      "source": "chest-opener.png"
+    }
+  },
+  {
+    "name": "Chest opener arms wide",
+    "slug": "chest-opener-arms-wide",
+    "cue": "Arms wide, squeeze shoulder blades — breathe into the chest",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "shoulders",
+      "upper-body",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/chest-opener-arms-wide-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/chest-opener-arms-wide-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/chest-opener-arms-wide.jpg",
+      "source": "chest-opener-arms-wide.png"
+    }
+  },
+  {
+    "name": "Child's Pose",
+    "slug": "childs-pose",
+    "cue": "Knees wide, arms extended — breathe into the hips and lower back each side",
+    "aliases": [],
+    "steps": [
+      "Kneel on the mat and sit back onto your heels with your knees hip-width apart.",
+      "Fold forward and extend your arms straight out in front of you on the mat.",
+      "Lower your forehead to the mat and relax your chest toward the floor.",
+      "Hold the stretch breathing deeply and letting your body sink with each exhale."
+    ],
+    "areas": [
+      "Back",
+      "Chest",
+      "Core",
+      "Hips",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Chest & Triceps",
+      "Pull Day",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "pull-day",
+      "chest-and-triceps",
+      "back-and-biceps",
+      "hips",
+      "quadriceps",
+      "back",
+      "shoulders",
+      "chest",
+      "core",
+      "upper-body",
+      "full-body",
+      "wake-up",
+      "before-bed",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/childs-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/childs-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/childs-pose.jpg",
+      "source": "childs-pose.webp"
+    }
+  },
+  {
+    "name": "Chin Retractions",
+    "slug": "chin-retractions",
+    "cue": "Tuck chin straight back, keep eyes level — feel the stretch at the base of the skull",
+    "aliases": [],
+    "steps": [],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "tech-neck"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/chin-retractions-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/chin-retractions-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/chin-retractions.jpg",
+      "source": "chin-retractions.png"
+    }
+  },
+  {
+    "name": "Cow face",
+    "slug": "cow-face",
+    "cue": "One arm up, one down, reach to clasp — open the shoulder each side",
+    "aliases": [],
+    "steps": [
+      "Stand tall and raise one arm overhead, bending it at the elbow so your hand reaches down your upper back.",
+      "Bring your other arm behind your lower back and try to clasp both hands together.",
+      "Keep your chest open and avoid leaning to either side.",
+      "Hold the stretch then switch sides and repeat."
+    ],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "back-and-biceps",
+      "shoulders",
+      "chest",
+      "upper-body",
+      "full-body",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/cow-face-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/cow-face-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/cow-face.jpg",
+      "source": "cow-face.png"
+    }
+  },
+  {
+    "name": "Deep squat hold",
+    "slug": "deep-squat-hold",
+    "cue": "Full depth squat, elbows press knees out — stay and breathe",
+    "aliases": [
+      "Squat stretch"
+    ],
+    "steps": [
+      "Stand with your feet wider than shoulder-width apart and toes pointing outward.",
+      "Lower your hips down into a deep squat, keeping your heels flat on the floor.",
+      "Bring your hands together at your chest and use your elbows to press your knees outward.",
+      "Hold the position keeping your chest tall and breathing steadily."
+    ],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      40
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/deep-squat-hold-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/deep-squat-hold-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/deep-squat-hold.jpg",
+      "source": "deep-squat-hold.png"
+    }
+  },
+  {
+    "name": "Diver",
+    "slug": "diver",
+    "cue": "Arms swept back, chest lifted — full anterior chain each side",
+    "aliases": [],
+    "steps": [
+      "Stand with feet hip-width apart and hinge forward from your hips keeping your back flat.",
+      "Extend both arms straight forward at shoulder height, parallel to the floor.",
+      "Keep your legs straight and core engaged, forming a straight line from hands to hips.",
+      "Hold the position breathing steadily and feeling the stretch across your upper back."
+    ],
+    "areas": [
+      "Back",
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Pull Day",
+      "Push Day"
+    ],
+    "level": "Advanced",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "pull-day",
+      "chest-and-triceps",
+      "shoulders",
+      "upper-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/diver-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/diver-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/diver.jpg",
+      "source": "diver.png"
+    }
+  },
+  {
+    "name": "Diver chest out",
+    "slug": "diver-chest-out",
+    "cue": "Arms back, chest forward — gentle anterior chain opener",
+    "aliases": [],
+    "steps": [
+      "Stand tall and clasp your hands together behind your back with arms straight.",
+      "Squeeze your shoulder blades together and push your arms back and downward.",
+      "Lift your chest up and forward, opening through the front of your shoulders.",
+      "Hold the stretch keeping your core engaged and breathing steadily."
+    ],
+    "areas": [
+      "Back",
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "back",
+      "shoulders",
+      "chest",
+      "upper-body",
+      "tech-neck",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/diver-chest-out-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/diver-chest-out-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/diver-chest-out.jpg",
+      "source": "diver-chest-out.png"
+    }
+  },
+  {
+    "name": "Door Stretch",
+    "slug": "door-stretch",
+    "cue": "One hand on frame, lean gently into the doorway — feel the chest open",
+    "aliases": [],
+    "steps": [
+      "Stand in a doorway and place both hands on the door frame at shoulder height.",
+      "Step one foot forward through the doorway and lean your body forward.",
+      "Keep your chest open and feel the stretch across your chest and shoulders.",
+      "Hold the position breathing steadily."
+    ],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": "doorway",
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "chest",
+      "tech-neck",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/door-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/door-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/door-stretch.jpg",
+      "source": "door-stretch.png"
+    }
+  },
+  {
+    "name": "Downward dog",
+    "slug": "downward-dog",
+    "cue": "Drive heels down, lengthen spine — breathe into the back body",
+    "aliases": [
+      "Downward Dog Hold"
+    ],
+    "steps": [
+      "Start on all fours with your wrists under your shoulders and knees under your hips.",
+      "Tuck your toes and lift your hips up and back, straightening your legs.",
+      "Press your hands firmly into the mat and let your head hang between your arms.",
+      "Hold the position keeping your spine long and breathing steadily."
+    ],
+    "areas": [
+      "Back",
+      "Core",
+      "Hamstrings",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "back-and-biceps",
+      "hamstrings",
+      "quadriceps",
+      "back",
+      "core",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/downward-dog-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/downward-dog-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/downward-dog.jpg",
+      "source": "downward-dog-hold.png"
+    }
+  },
+  {
+    "name": "Frog stretch",
+    "slug": "frog-stretch",
+    "cue": "Knees wide, hips back — breathe and let the inner thighs open gradually",
+    "aliases": [
+      "Frog pose"
+    ],
+    "steps": [],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "full-body",
+      "before-bed",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/frog-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/frog-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/frog-stretch.jpg",
+      "source": "frog-stretch.png"
+    }
+  },
+  {
+    "name": "Front Split",
+    "slug": "front-split",
+    "cue": "Slide into a split as far as comfortable, square the hips — breathe and ease deeper",
+    "aliases": [],
+    "steps": [],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "splits-2",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/front-split-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/front-split-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/front-split.jpg",
+      "source": "Front-split.png"
+    }
+  },
+  {
+    "name": "Happy Baby",
+    "slug": "happy-baby",
+    "cue": "Lie on your back, grab the outsides of your feet, knees toward armpits — rock gently side to side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Advanced",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      40
+    ],
+    "routines": [
+      "hips",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/happy-baby-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/happy-baby-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/happy-baby.jpg",
+      "source": "happy-baby.png"
+    }
+  },
+  {
+    "name": "Hero pose",
+    "slug": "hero-pose",
+    "cue": "One leg back, reach for ankle — open the hip and front body each side",
+    "aliases": [],
+    "steps": [
+      "Lie face down on the mat and prop yourself up on one forearm.",
+      "Bend the same-side knee and reach back to grab your ankle with your free hand.",
+      "Gently pull your foot toward your glute feeling the stretch in your quad and hip flexor.",
+      "Hold the stretch then switch sides and repeat."
+    ],
+    "areas": [
+      "Chest",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "quadriceps",
+      "chest",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/hero-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/hero-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/hero-pose.jpg",
+      "source": "hero-pose.png"
+    }
+  },
+  {
+    "name": "Hip circles",
+    "slug": "hip-circles",
+    "cue": "Hands on hips, draw slow wide circles — loosen the hips each direction",
+    "aliases": [
+      "Dynamic Hip Circles"
+    ],
+    "steps": [
+      "Stand with feet hip-width apart and place your hands on your hips.",
+      "Begin making slow large circles with your hips in one direction.",
+      "Complete the set number of rotations then switch to the opposite direction.",
+      "Keep your upper body relaxed and your movements smooth and controlled."
+    ],
+    "areas": [
+      "Core",
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": 30,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "core",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/hip-circles-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/hip-circles-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/hip-circles.jpg",
+      "source": "dynamic-hip-circles-1.webp"
+    }
+  },
+  {
+    "name": "Hip flexor",
+    "slug": "hip-flexor",
+    "cue": "Back knee down, stay upright, feel the front hip open",
+    "aliases": [],
+    "steps": [
+      "Kneel on one knee with your other foot flat on the floor in front of you at 90 degrees.",
+      "Push your hips forward and raise both arms straight overhead.",
+      "Keep your torso upright and feel the stretch deep in your back hip flexor.",
+      "Hold the stretch then switch sides and repeat."
+    ],
+    "areas": [
+      "Hips",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "full-body",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/hip-flexor-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/hip-flexor-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/hip-flexor.jpg",
+      "source": "hip-flexor.png"
+    }
+  },
+  {
+    "name": "Knee to chest",
+    "slug": "knee-to-chest",
+    "cue": "Pull both legs in firmly, deepen the outer hip each side",
+    "aliases": [
+      "Knees to chest"
+    ],
+    "steps": [
+      "Lie flat on your back on the mat with your legs extended.",
+      "Bring both knees up toward your chest and wrap your arms around your shins.",
+      "Gently pull your knees closer to your chest and let your lower back press into the mat.",
+      "Hold the stretch breathing steadily and feeling it in your lower back and hips."
+    ],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "leg-day",
+      "back-and-biceps",
+      "hips",
+      "quadriceps",
+      "back",
+      "core",
+      "full-body",
+      "wake-up",
+      "before-bed",
+      "pelvic-tilt",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/knee-to-chest-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/knee-to-chest-800.webp",
+        "width": 704,
+        "height": 704
+      },
+      "og": "/images/stretches/og/knee-to-chest.jpg",
+      "source": "Knee-to-chest.png"
+    }
+  },
+  {
+    "name": "Kneeling quad stretch",
+    "slug": "kneeling-quad-stretch",
+    "cue": "On back, raise one leg, hold behind thigh — feel the stretch each side",
+    "aliases": [],
+    "steps": [
+      "Kneel on one knee with your other foot flat on the floor in front of you.",
+      "Keep your torso upright and gently push your hips forward.",
+      "Hold your back foot with the same-side hand to deepen the stretch if comfortable.",
+      "Hold the stretch feeling it in your quad and hip flexor, then switch sides and repeat."
+    ],
+    "areas": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "hamstrings",
+      "quadriceps",
+      "splits-2",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/kneeling-quad-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/kneeling-quad-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/kneeling-quad-stretch.jpg",
+      "source": "kneeling-quad-stretch.webp"
+    }
+  },
+  {
+    "name": "Kneeling side bend",
+    "slug": "kneeling-side-bend",
+    "cue": "Kneel, arm overhead, lean to the side — feel the lateral stretch each side",
+    "aliases": [],
+    "steps": [
+      "Kneel on one knee with your other foot flat on the floor in front of you at 90 degrees.",
+      "Place one hand on your hip and raise the opposite arm straight up overhead.",
+      "Lean your torso to the side toward your front leg feeling the stretch along your side.",
+      "Hold the stretch then switch sides and repeat."
+    ],
+    "areas": [
+      "Back",
+      "Core",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "back-and-biceps",
+      "quadriceps",
+      "back",
+      "shoulders",
+      "core"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/kneeling-side-bend-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/kneeling-side-bend-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/kneeling-side-bend.jpg",
+      "source": "kneeling-side-bend.png"
+    }
+  },
+  {
+    "name": "Lizard pose",
+    "slug": "lizard-pose",
+    "cue": "Lunge with rotation and reach — complete hip chain each side",
+    "aliases": [],
+    "steps": [
+      "Start in a lunge with your right foot forward, placing both hands on the inside of your front foot.",
+      "Lower your back knee to the mat and sink your hips toward the floor.",
+      "Keep your chest open and hold the position feeling the stretch deep in your hip and groin.",
+      "Hold the stretch then switch sides and repeat."
+    ],
+    "areas": [
+      "Back",
+      "Hamstrings",
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Advanced",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "back",
+      "full-body",
+      "splits-1",
+      "splits-2",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/lizard-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/lizard-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/lizard-pose.jpg",
+      "source": "Lizard-pose.png"
+    }
+  },
+  {
+    "name": "Lunge",
+    "slug": "lunge",
+    "cue": "Step forward into a lunge, hold steady — hip flexor and quad each side",
+    "aliases": [],
+    "steps": [
+      "Step one foot forward into a lunge position with your front knee at 90 degrees.",
+      "Lower your back knee toward the mat keeping your torso upright.",
+      "Place both hands on your front thigh for support and keep your chest tall.",
+      "Hold the stretch feeling it in your hip flexor, then switch sides and repeat."
+    ],
+    "areas": [
+      "Hips",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      40
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "quadriceps",
+      "pelvic-tilt",
+      "splits-1",
+      "splits-2",
+      "splits-3",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/lunge-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/lunge-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/lunge.jpg",
+      "source": "lunge.png"
+    }
+  },
+  {
+    "name": "Lying butterfly",
+    "slug": "lying-butterfly",
+    "cue": "One leg extended, pull other knee to chest — feel the hip open",
+    "aliases": [
+      "Reclined butterfly"
+    ],
+    "steps": [
+      "Lie flat on your back and bring the soles of your feet together in front of you.",
+      "Let your knees fall out to the sides toward the mat.",
+      "Place your hands on your belly or let your arms rest by your sides.",
+      "Hold the stretch breathing deeply and feeling it in your inner thighs and hips."
+    ],
+    "areas": [
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      40
+    ],
+    "routines": [
+      "hips",
+      "wake-up",
+      "before-bed",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/lying-butterfly-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/lying-butterfly-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/lying-butterfly.jpg",
+      "source": "lying-butterfly.png"
+    }
+  },
+  {
+    "name": "Lying hamstring stretch",
+    "slug": "lying-hamstring-stretch",
+    "cue": "Pull leg toward ceiling — keep it completely straight, each side",
+    "aliases": [
+      "Supine hamstring"
+    ],
+    "steps": [],
+    "areas": [
+      "Hamstrings"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      40
+    ],
+    "routines": [
+      "leg-day",
+      "hamstrings",
+      "before-bed"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/lying-hamstring-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/lying-hamstring-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/lying-hamstring-stretch.jpg",
+      "source": "Lying-single-leg-raise-hold.png"
+    }
+  },
+  {
+    "name": "Neck rotation",
+    "slug": "neck-rotation",
+    "cue": "Slow ear-to-shoulder then chin-to-chest — each direction gently",
+    "aliases": [],
+    "steps": [
+      "Sit or stand tall and slowly rotate your head to one side as far as comfortable.",
+      "Hold briefly then rotate to the other side and repeat."
+    ],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "wake-up",
+      "tech-neck"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/neck-rotation-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/neck-rotation-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/neck-rotation.jpg",
+      "source": "neck-rotation.png"
+    }
+  },
+  {
+    "name": "Overhead tricep",
+    "slug": "overhead-tricep",
+    "cue": "Arm overhead, guide elbow with other hand — feel the tricep each side",
+    "aliases": [
+      "Overhead tricep stretch"
+    ],
+    "steps": [
+      "Stand or sit tall and raise one arm overhead, bending it at the elbow so your hand reaches down your upper back.",
+      "Use your opposite hand to gently press the elbow further down to deepen the stretch.",
+      "Keep your chest open and avoid leaning to the side.",
+      "Hold the stretch then switch sides and repeat."
+    ],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "shoulders",
+      "chest",
+      "upper-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/overhead-tricep-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/overhead-tricep-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/overhead-tricep.jpg",
+      "source": "overhead-tricep.png"
+    }
+  },
+  {
+    "name": "Passive wide leg fold",
+    "slug": "passive-wide-leg-fold",
+    "cue": "Wide V-sit, fold forward from hips — breathe into the stretch",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Core",
+      "Hamstrings",
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "hips",
+      "hamstrings",
+      "core",
+      "full-body",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/passive-wide-leg-fold-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/passive-wide-leg-fold-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/passive-wide-leg-fold.jpg",
+      "source": "passive-wide-leg-fold.png"
+    }
+  },
+  {
+    "name": "Pelvic Tilt Press",
+    "slug": "pelvic-tilt-press",
+    "cue": "Flatten your lower back into the floor, tilt the pelvis up — hold and release slowly",
+    "aliases": [],
+    "steps": [],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "pelvic-tilt"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/pelvic-tilt-press-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/pelvic-tilt-press-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/pelvic-tilt-press.jpg",
+      "source": "pelvic-tilt-press.png"
+    }
+  },
+  {
+    "name": "Pigeon pose",
+    "slug": "pigeon-pose",
+    "cue": "Square the hips, fold over front leg — deep hip and hamstring each side",
+    "aliases": [],
+    "steps": [
+      "Start in a lunge and bring your front knee forward, placing it behind your front wrist with your shin angled across the mat.",
+      "Extend your back leg straight behind you and lower your hips toward the mat.",
+      "Fold forward over your front leg and rest on your forearms or extend your arms fully forward.",
+      "Hold the stretch breathing deeply and feeling it deep in your front hip and glute, then switch sides."
+    ],
+    "areas": [
+      "Hamstrings",
+      "Hips",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "quadriceps",
+      "full-body",
+      "pelvic-tilt",
+      "splits-2",
+      "splits-3",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/pigeon-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/pigeon-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/pigeon-pose.jpg",
+      "source": "pigeon-pose.png"
+    }
+  },
+  {
+    "name": "Plow",
+    "slug": "plow",
+    "cue": "Roll legs overhead, feet toward floor — breathe into the posterior chain",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Core",
+      "Hamstrings"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "back-and-biceps",
+      "hamstrings",
+      "back",
+      "core",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/plow-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/plow-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/plow.jpg",
+      "source": "Plow.png"
+    }
+  },
+  {
+    "name": "Reclining hero pose",
+    "slug": "reclining-hero-pose",
+    "cue": "Lie fully back in hero pose — breathe into the deep quad stretch",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "quadriceps"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/reclining-hero-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/reclining-hero-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/reclining-hero-pose.jpg",
+      "source": "reclining-hero-pose.webp"
+    }
+  },
+  {
+    "name": "Reverse lunge",
+    "slug": "reverse-lunge",
+    "cue": "Step back into a lunge, back knee hovers — feel the hip flexor open each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Hamstrings",
+      "Hips",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "quadriceps",
+      "back",
+      "splits-1",
+      "splits-2",
+      "splits-3",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/reverse-lunge-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/reverse-lunge-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/reverse-lunge.jpg",
+      "source": "reverse-lunge.png"
+    }
+  },
+  {
+    "name": "Seated chest",
+    "slug": "seated-chest",
+    "cue": "One hand on frame, rotate body away — front shoulder each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Chest",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "shoulders",
+      "chest",
+      "upper-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/seated-chest-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/seated-chest-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/seated-chest.jpg",
+      "source": "seated-chest.png"
+    }
+  },
+  {
+    "name": "Seated forward fold",
+    "slug": "seated-forward-fold",
+    "cue": "Long spine, hinge from hips, reach past your feet and hold",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Hamstrings"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "leg-day",
+      "back-and-biceps",
+      "hamstrings",
+      "back",
+      "full-body",
+      "splits-1",
+      "splits-2",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/seated-forward-fold-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/seated-forward-fold-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/seated-forward-fold.jpg",
+      "source": "seated forward fold.png"
+    }
+  },
+  {
+    "name": "Seated upper body twist",
+    "slug": "seated-upper-body-twist",
+    "cue": "Sit tall, rotate through the spine — feel the twist through the whole upper body each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Chest",
+      "Core",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "back-and-biceps",
+      "back",
+      "shoulders",
+      "core",
+      "upper-body",
+      "back-posture-1",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/seated-upper-body-twist-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/seated-upper-body-twist-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/seated-upper-body-twist.jpg",
+      "source": "upper body twist.webp"
+    }
+  },
+  {
+    "name": "Shoulder rolls",
+    "slug": "shoulder-rolls",
+    "cue": "Full shoulder rolls backward, hold at end range — each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Shoulders"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "shoulders",
+      "upper-body",
+      "wake-up"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/shoulder-rolls-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/shoulder-rolls-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/shoulder-rolls.jpg",
+      "source": "shoulder-rolls-2.png"
+    }
+  },
+  {
+    "name": "Side bend",
+    "slug": "side-bend",
+    "cue": "Arm overhead, deep lean — long lateral line from hip to fingertip each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Core"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day",
+      "Push Day"
+    ],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "pull-day",
+      "back-and-biceps",
+      "core",
+      "upper-body",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/side-bend-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/side-bend-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/side-bend.jpg",
+      "source": "side-bend.png"
+    }
+  },
+  {
+    "name": "Side lunge",
+    "slug": "side-lunge",
+    "cue": "Step wide, bend into one knee, other leg straight — feel the inner hamstring each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hamstrings",
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "full-body",
+      "splits-3",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/side-lunge-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/side-lunge-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/side-lunge.jpg",
+      "source": "side-lunge.png"
+    }
+  },
+  {
+    "name": "Side-lying quad stretch",
+    "slug": "side-lying-quad-stretch",
+    "cue": "Lie on side, pull top heel gently toward glutes each side",
+    "aliases": [
+      "Lying quad stretch",
+      "Side-Lying Quad Stretch Deep"
+    ],
+    "steps": [],
+    "areas": [
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "quadriceps",
+      "back",
+      "before-bed",
+      "pelvic-tilt",
+      "splits-1",
+      "splits-2",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/side-lying-quad-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/side-lying-quad-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/side-lying-quad-stretch.jpg",
+      "source": "Side-lying-quad-stretch-deep.png"
+    }
+  },
+  {
+    "name": "Single Knee to Chest",
+    "slug": "single-knee-to-chest",
+    "cue": "Hug one knee to your chest, other leg long on the floor — feel the lower back release each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "pelvic-tilt"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/single-knee-to-chest-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/single-knee-to-chest-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/single-knee-to-chest.jpg",
+      "source": "Single-knee-to-chest.png"
+    }
+  },
+  {
+    "name": "Single leg fold",
+    "slug": "single-leg-fold",
+    "cue": "One leg extended at 90°, hinge forward from hips — feel the hamstring each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hamstrings",
+      "Hips",
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "seated",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "quadriceps",
+      "splits-1",
+      "splits-2",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/single-leg-fold-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/single-leg-fold-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/single-leg-fold.jpg",
+      "source": "Single-leg-fold.png"
+    }
+  },
+  {
+    "name": "Single-leg deadlift stretch",
+    "slug": "single-leg-deadlift-stretch",
+    "cue": "Hinge forward, raise back leg — deep hamstring each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hamstrings",
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/single-leg-deadlift-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/single-leg-deadlift-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/single-leg-deadlift-stretch.jpg",
+      "source": "Single-leg-deadlift-stretch.png"
+    }
+  },
+  {
+    "name": "Sleeper stretch",
+    "slug": "sleeper-stretch",
+    "cue": "Side-lying, press arm toward floor — rotator cuff release each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Shoulders"
+    ],
+    "workouts": [
+      "Push Day"
+    ],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "shoulders",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/sleeper-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/sleeper-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/sleeper-stretch.jpg",
+      "source": "sleeper-stretch.png"
+    }
+  },
+  {
+    "name": "Soft bow pose",
+    "slug": "soft-bow-pose",
+    "cue": "Face down, pull both heels — feel the full bilateral quad stretch",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Advanced",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "quadriceps",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/soft-bow-pose-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/soft-bow-pose-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/soft-bow-pose.jpg",
+      "source": "Soft-bow-pose.png"
+    }
+  },
+  {
+    "name": "Standing hamstrings",
+    "slug": "standing-hamstrings",
+    "cue": "Stand tall, hinge forward from hips, reach toward the floor each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hamstrings"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hamstrings",
+      "full-body"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/standing-hamstrings-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/standing-hamstrings-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/standing-hamstrings.jpg",
+      "source": "Standing-hamstring.png"
+    }
+  },
+  {
+    "name": "Standing Hip Flexor",
+    "slug": "standing-hip-flexor",
+    "cue": "Step into a tall lunge, squeeze the back glute, push hips forward — hold each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/standing-hip-flexor-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/standing-hip-flexor-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/standing-hip-flexor.jpg",
+      "source": "Standing-hip-flexor.png"
+    }
+  },
+  {
+    "name": "Standing quad stretch",
+    "slug": "standing-quad-stretch",
+    "cue": "Hold a wall, gently pull heel toward glutes — breathe",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "quadriceps",
+      "splits-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/standing-quad-stretch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/standing-quad-stretch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/standing-quad-stretch.jpg",
+      "source": "standing-quad-stretch.png"
+    }
+  },
+  {
+    "name": "Straight legs against the wall",
+    "slug": "straight-legs-against-the-wall",
+    "cue": "Legs straight up the wall, relax completely — let gravity do the work",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hamstrings"
+    ],
+    "workouts": [],
+    "level": "Advanced",
+    "position": "floor",
+    "equipment": "wall",
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 60,
+    "durationRange": [
+      60,
+      60
+    ],
+    "routines": [
+      "hamstrings",
+      "full-body",
+      "before-bed"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/straight-legs-against-the-wall-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/straight-legs-against-the-wall-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/straight-legs-against-the-wall.jpg",
+      "source": "straight-legs-against-the-wall.png"
+    }
+  },
+  {
+    "name": "Superman",
+    "slug": "superman",
+    "cue": "Face down, arms extended forward — lift chest and legs off the floor, hold at top",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Core"
+    ],
+    "workouts": [
+      "Pull Day"
+    ],
+    "level": "Intermediate",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "dynamic",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "back",
+      "core",
+      "full-body",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/superman-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/superman-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/superman.jpg",
+      "source": "superman.png"
+    }
+  },
+  {
+    "name": "Supine spinal twist",
+    "slug": "supine-spinal-twist",
+    "cue": "Stack knees, rotate gently — feel the spinal release each side",
+    "aliases": [
+      "Spinal twist",
+      "Supine spinal rotation"
+    ],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Chest",
+      "Core"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "leg-day",
+      "back-and-biceps",
+      "hips",
+      "back",
+      "chest",
+      "core",
+      "full-body",
+      "wake-up",
+      "before-bed",
+      "pelvic-floor-2",
+      "pelvic-floor-3",
+      "back-posture-2"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/supine-spinal-twist-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/supine-spinal-twist-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/supine-spinal-twist.jpg",
+      "source": "supine-spinal-twist.webp"
+    }
+  },
+  {
+    "name": "Thunderbolt",
+    "slug": "thunderbolt",
+    "cue": "Sit back on heels, knees together — breathe into the quad stretch",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Quadriceps"
+    ],
+    "workouts": [],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      40
+    ],
+    "routines": [
+      "leg-day",
+      "quadriceps"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/thunderbolt-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/thunderbolt-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/thunderbolt.jpg",
+      "source": "thunderbolt.webp"
+    }
+  },
+  {
+    "name": "Toe touch",
+    "slug": "toe-touch",
+    "cue": "Soft knees, fold forward from hips, let arms hang heavy toward the floor",
+    "aliases": [],
+    "steps": [
+      "Stand with your feet hip-width apart and slowly fold forward from your hips.",
+      "Let your arms and head hang heavy toward the floor completely relaxed.",
+      "Keep a slight bend in your knees if needed and let gravity do the work.",
+      "Hold the stretch breathing steadily and sinking deeper with each exhale."
+    ],
+    "areas": [
+      "Back",
+      "Hamstrings"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "leg-day",
+      "back-and-biceps",
+      "hamstrings",
+      "back",
+      "upper-body",
+      "full-body",
+      "splits-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/toe-touch-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/toe-touch-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/toe-touch.jpg",
+      "source": "toe-touch.png"
+    }
+  },
+  {
+    "name": "Upward dog",
+    "slug": "upward-dog",
+    "cue": "Low lunge, feel the back quad and hip flexor lengthen each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Chest",
+      "Core",
+      "Hamstrings",
+      "Hips",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Chest & Triceps",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "floor",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "chest-and-triceps",
+      "hamstrings",
+      "quadriceps",
+      "shoulders",
+      "chest",
+      "core",
+      "upper-body",
+      "full-body",
+      "before-bed",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/upward-dog-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/upward-dog-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/upward-dog.jpg",
+      "source": "upward-dog.png"
+    }
+  },
+  {
+    "name": "Upward salute",
+    "slug": "upward-salute",
+    "cue": "Arms overhead, slight lean back — lengthen the full spine each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Chest",
+      "Core",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Pull Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      30,
+      60
+    ],
+    "routines": [
+      "pull-day",
+      "back-and-biceps",
+      "quadriceps",
+      "back",
+      "chest",
+      "core",
+      "upper-body",
+      "tech-neck",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/upward-salute-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/upward-salute-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/upward-salute.jpg",
+      "source": "upward-salute.png"
+    }
+  },
+  {
+    "name": "Wall dog",
+    "slug": "wall-dog",
+    "cue": "Hands on wall, step back, hinge — feel the lat and shoulder stretch each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Back",
+      "Chest",
+      "Hamstrings",
+      "Shoulders"
+    ],
+    "workouts": [
+      "Back & Biceps",
+      "Chest & Triceps",
+      "Pull Day",
+      "Push Day"
+    ],
+    "level": "Beginner",
+    "position": "standing",
+    "equipment": "wall",
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "push-day",
+      "pull-day",
+      "chest-and-triceps",
+      "back-and-biceps",
+      "hamstrings",
+      "back",
+      "shoulders",
+      "chest",
+      "upper-body",
+      "full-body",
+      "tech-neck"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/wall-dog-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/wall-dog-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/wall-dog.jpg",
+      "source": "wall-dog.png"
+    }
+  },
+  {
+    "name": "Wall Pecs",
+    "slug": "wall-pecs",
+    "cue": "Forearm on the wall at shoulder height, rotate away — feel the chest stretch each side",
+    "aliases": [],
+    "steps": [],
+    "areas": [],
+    "workouts": [],
+    "level": null,
+    "position": "standing",
+    "equipment": "wall",
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": null,
+    "durationRange": null,
+    "routines": [
+      "tech-neck"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/wall-pecs-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/wall-pecs-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/wall-pecs.jpg",
+      "source": "Wall-pecs.png"
+    }
+  },
+  {
+    "name": "Wide leg bend",
+    "slug": "wide-leg-bend",
+    "cue": "Wide feet, sink into squat, elbows press knees outward",
+    "aliases": [],
+    "steps": [],
+    "areas": [
+      "Hamstrings",
+      "Hips"
+    ],
+    "workouts": [],
+    "level": "Intermediate",
+    "position": "standing",
+    "equipment": null,
+    "sideSwitch": false,
+    "kind": "static",
+    "defaultDuration": 40,
+    "durationRange": [
+      40,
+      60
+    ],
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "full-body",
+      "splits-2",
+      "splits-3",
+      "pelvic-floor-2",
+      "pelvic-floor-3"
+    ],
+    "image": {
+      "card": {
+        "src": "/images/stretches/wide-leg-bend-400.webp",
+        "width": 400,
+        "height": 400
+      },
+      "detail": {
+        "src": "/images/stretches/wide-leg-bend-800.webp",
+        "width": 800,
+        "height": 800
+      },
+      "og": "/images/stretches/og/wide-leg-bend.jpg",
+      "source": "Wide-leg-bend.png"
+    }
+  }
+]

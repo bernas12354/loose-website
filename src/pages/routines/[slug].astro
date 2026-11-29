@@ -1,0 +1,268 @@
+---
+// One page per routine in the app's library (src/data/routines.json, from npm run sync-stretches).
+//   levels: Browse-by-area and Gym recovery routines (Beginner / Intermediate / Advanced)
+//   fixed:  curated routines with one stretch list (Wake Up, Before Bed, categories)
+//   daily:  Daily Stretch, generated fresh every day in the app (no fixed list)
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import routineData from '../../data/routines.json';
+import sections from '../../data/routine-sections.json';
+import stretchData from '../../data/stretches.json';
+import { routineMeta } from '../../data/routine-meta';
+import { fitDescription, fitTitle, howToJsonLd, reviewedFor, fmtSeconds, type FaqItem } from '../../lib/seo';
+
+type Routine = (typeof routineData)[number];
+type Ex = { name: string; slug: string | null; duration: number; rotates?: boolean };
+type Level = { level: string; minutes: number; exercises: Ex[] };
+
+export function getStaticPaths() {
+  return routineData.map((r) => ({ params: { slug: r.slug }, props: { routine: r } }));
+}
+
+const { routine } = Astro.props as { routine: Routine };
+const r = routine as Routine & { levels?: Level[]; exercises?: Ex[]; minutes?: number; approxStretches?: number; group?: string };
+const meta = routineMeta[r.slug];
+const path = `/routines/${r.slug}/`;
+const lower = r.name.charAt(0).toLowerCase() + r.name.slice(1);
+const sectionNames = r.sections.map((id) => sections.find((s) => s.id === id)!.name);
+const bySlug = Object.fromEntries(stretchData.map((s) => [s.slug, s]));
+const levels: Level[] = r.levels ?? [];
+const allEx: Ex[] = r.kind === 'levels' ? levels.flatMap((l) => l.exercises) : (r.exercises ?? []);
+const equipment = [...new Set(allEx.map((e) => (e.slug ? bySlug[e.slug]?.equipment : null)).filter(Boolean))] as string[];
+const anyRotates = allEx.some((e) => e.rotates);
+const totalSeconds = (list: Ex[]) => list.reduce((t, e) => t + e.duration, 0);
+
+let minRange = '';
+let countText = '';
+if (r.kind === 'levels') {
+  const mins = levels.map((l) => l.minutes);
+  const counts = levels.map((l) => l.exercises.length);
+  minRange = `${Math.min(...mins)} to ${Math.max(...mins)} minutes`;
+  countText = `${counts.join(', ').replace(/, (\d+)$/, ' or $1')} stretches depending on the level you choose`;
+} else if (r.kind === 'fixed') {
+  minRange = `${r.minutes}-minute`;
+  countText = `${r.exercises!.length} stretches`;
+} else {
+  minRange = `about ${r.minutes}-minute`;
+  countText = `about ${r.approxStretches} stretches that change every day`;
+}
+
+const answer =
+  r.kind === 'levels'
+    ? `The Loose ${lower} routine is a ${minRange.replace(/minutes$/, 'minute')} stretching routine for the ${meta.focus}, with ${countText}.`
+    : r.kind === 'fixed'
+      ? `${r.name} is a ${minRange} Loose routine for the ${meta.focus}, with ${countText}.`
+      : `Daily Stretch is an ${minRange} Loose routine with ${countText}, each day focused on different muscles.`;
+
+const faq: FaqItem[] = [];
+if (r.kind === 'levels') {
+  faq.push({
+    q: `How long is the ${lower} stretching routine?`,
+    a: `${minRange}. ${levels.map((l) => `${l.level} is about ${l.minutes} minutes with ${l.exercises.length} stretches`).join('; ')}.`,
+  });
+} else if (r.kind === 'fixed') {
+  faq.push({ q: `How long is the ${r.name} routine?`, a: `About ${r.minutes} minutes, with ${r.exercises!.length} stretches.` });
+} else {
+  faq.push({ q: 'How long is Daily Stretch?', a: `About ${r.minutes} minutes, with about ${r.approxStretches} stretches.` });
+  faq.push({
+    q: 'Why does Daily Stretch change every day?',
+    a: 'Loose builds it fresh each day, with a different muscle focus by day of the week, so the stretches vary from day to day.',
+  });
+}
+if (r.sections.includes('gym-recovery')) {
+  faq.push({
+    q: `When should I do the ${lower} routine?`,
+    a: 'Any time after your workout, or later the same day. If you set up a Plan in Loose, Home also recommends a routine after each training day.',
+  });
+}
+if (anyRotates) {
+  faq.push({
+    q: 'Does the routine change?',
+    a: 'Yes. A few stretches swap to an alternative every Monday; they are marked “rotates” below. The rest of the routine stays the same.',
+  });
+}
+faq.push({ q: 'Can I change the time for each stretch?', a: 'Yes. Each stretch in a Loose routine has its own timer that you can adjust before you start.' });
+if (r.kind !== 'daily') {
+  faq.push({
+    q: `Do I need equipment for the ${lower} routine?`,
+    a: equipment.length
+      ? `Only ${equipment.map((e) => (e === 'wall' ? 'a wall' : 'a doorway')).join(' and ')} for some stretches. Everything else needs only floor space.`
+      : 'No. You only need some floor space, and a mat if the floor is hard.',
+  });
+}
+
+// Related: the same series first (e.g. Splits 1–3), then the rest of the same section.
+const sameGroup = r.group ? routineData.filter((x) => (x as { group?: string }).group === r.group && x.slug !== r.slug) : [];
+const sameSection = routineData.filter((x) => x.slug !== r.slug && !sameGroup.includes(x) && x.sections.some((s) => r.sections.includes(s)));
+const related = [...sameGroup, ...sameSection]
+  .slice(0, 5)
+  .map((x) => ({ href: `/routines/${x.slug}/`, label: `${x.name} routine`, note: routineMeta[x.slug]?.focus }))
+  .concat([{ href: '/routines/', label: 'All routines', note: `${routineData.length} routines in ${sections.length} sections` }]);
+
+const stepsFor = r.kind === 'levels' ? (levels.find((l) => l.level === 'Intermediate') ?? levels[0]).exercises : (r.exercises ?? []);
+const jsonLd =
+  r.kind === 'daily'
+    ? []
+    : [
+        howToJsonLd({
+          name: r.kind === 'levels' ? `${r.name} stretching routine (Intermediate)` : `${r.name} stretching routine`,
+          description: answer,
+          path,
+          reviewed: reviewedFor(path),
+          totalSeconds: totalSeconds(stepsFor),
+          steps: stepsFor.map((e) => ({ name: e.name, text: `${e.name}: ${fmtSeconds(e.duration)}.` })),
+        }),
+      ];
+const titleRange = r.kind === 'levels' ? minRange : r.kind === 'fixed' ? `${r.minutes} minutes` : `about ${r.minutes} minutes`;
+const stepLevel = r.kind === 'levels' ? (levels.find((l) => l.level === 'Intermediate') ?? levels[0]).level : null;
+---
+
+<ContentLayout
+  title={fitTitle([`${r.name} stretching routine: ${titleRange} | Loose`, `${r.name} stretching routine: ${titleRange}`, `${r.name} stretching routine | Loose`])}
+  description={fitDescription([
+    r.kind === 'levels'
+      ? `${r.name} stretching routine in Loose: ${minRange} for the ${meta.focus}, at Beginner, Intermediate and Advanced level.`
+      : answer,
+    r.kind === 'daily' ? 'How it works in the Loose iPhone app.' : 'Every stretch in order, with its timing and how to do it.',
+    r.kind === 'daily' ? '' : 'Every stretch with its timing.',
+    r.sections.includes('gym-recovery') ? 'Made for stretching after the gym.' : 'In the Loose iPhone app.',
+  ])}
+  h1={`${r.name} stretching routine`}
+  answer={answer}
+  eyebrow={sectionNames[0]}
+  crumbs={[
+    { label: 'Routines', href: '/routines/' },
+    { label: r.name, href: path },
+  ]}
+  faq={faq}
+  related={related}
+  jsonLd={jsonLd}
+>
+  <section class="block">
+    <h2>Who it is for</h2>
+    <p>{meta.forWho}</p>
+    <p>In the app: <strong>{meta.appName}</strong>.</p>
+  </section>
+
+  {
+    r.kind === 'levels' && (
+      <>
+        <section class="block">
+          <h2>At a glance</h2>
+          <div class="table-wrap compact">
+            <table>
+              <caption>{r.name} routine by level</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Level</th>
+                  <th scope="col">Duration</th>
+                  <th scope="col">Stretches</th>
+                </tr>
+              </thead>
+              <tbody>
+                {levels.map((l) => (
+                  <tr>
+                    <th scope="row">{l.level}</th>
+                    <td>About {l.minutes} min</td>
+                    <td>{l.exercises.length}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+        {levels.map((l) => (
+          <section class="block" id={l.level.toLowerCase()}>
+            <h2>
+              {l.level}: {l.exercises.length} stretches, about {l.minutes} minutes
+            </h2>
+            <div class="table-wrap compact">
+              <table>
+                <caption>
+                  {r.name}, {l.level} level
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Stretch</th>
+                    <th scope="col">Time</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {l.exercises.map((e, i) => (
+                    <tr id={l.level === stepLevel ? `step-${i + 1}` : undefined}>
+                      <td>{i + 1}</td>
+                      <td>
+                        {e.slug ? <a href={`/stretches/${e.slug}/`}>{e.name}</a> : e.name}
+                        {e.rotates && (
+                          <span class="pill" style="margin-left:8px">
+                            rotates
+                          </span>
+                        )}
+                      </td>
+                      <td>{fmtSeconds(e.duration)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        ))}
+        {anyRotates && (
+          <p class="note">
+            Stretches marked “rotates” swap to an alternative stretch every Monday in the app. This page shows the base
+            version of each routine.
+          </p>
+        )}
+      </>
+    )
+  }
+
+  {
+    r.kind === 'fixed' && (
+      <section class="block">
+        <h2>
+          The {r.exercises!.length} stretches, about {r.minutes} minutes
+        </h2>
+        <div class="table-wrap compact">
+          <table>
+            <caption>{r.name} routine</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Stretch</th>
+                <th scope="col">Time</th>
+              </tr>
+            </thead>
+            <tbody>
+              {r.exercises!.map((e, i) => (
+                <tr id={`step-${i + 1}`}>
+                  <td>{i + 1}</td>
+                  <td>{e.slug ? <a href={`/stretches/${e.slug}/`}>{e.name}</a> : e.name}</td>
+                  <td>{fmtSeconds(e.duration)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    r.kind === 'daily' && (
+      <section class="block">
+        <h2>How Daily Stretch works</h2>
+        <ul>
+          <li>It is on the Loose Home screen as a 7-minute card, next to Wake Up and Before Bed.</li>
+          <li>Loose builds it fresh every day, with a muscle focus that changes by day of the week.</li>
+          <li>You can adjust the time for each stretch before you start.</li>
+        </ul>
+        <p>
+          Because it changes daily, it has no fixed list. For the same stretches every time, try{' '}
+          <a href="/routines/wake-up/">Wake Up</a>, <a href="/routines/before-bed/">Before Bed</a> or a{' '}
+          <a href="/routines/full-body/">Full body</a> routine.
+        </p>
+      </section>
+    )
+  }
+</ContentLayout>

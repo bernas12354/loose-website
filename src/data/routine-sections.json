@@ -1,0 +1,54 @@
+[
+  {
+    "id": "gym-recovery",
+    "name": "Gym recovery",
+    "routines": [
+      "push-day",
+      "pull-day",
+      "leg-day",
+      "chest-and-triceps",
+      "back-and-biceps"
+    ]
+  },
+  {
+    "id": "browse-by-area",
+    "name": "Browse by area",
+    "routines": [
+      "leg-day",
+      "hips",
+      "hamstrings",
+      "quadriceps",
+      "back",
+      "shoulders",
+      "chest",
+      "core",
+      "upper-body",
+      "full-body"
+    ]
+  },
+  {
+    "id": "daily",
+    "name": "Morning, daily and evening",
+    "routines": [
+      "wake-up",
+      "daily-stretch",
+      "before-bed"
+    ]
+  },
+  {
+    "id": "category",
+    "name": "Browse by category",
+    "routines": [
+      "pelvic-tilt",
+      "tech-neck",
+      "splits-1",
+      "splits-2",
+      "splits-3",
+      "pelvic-floor-1",
+      "pelvic-floor-2",
+      "pelvic-floor-3",
+      "back-posture-1",
+      "back-posture-2"
+    ]
+  }
+]

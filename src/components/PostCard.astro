@@ -1,0 +1,30 @@
+---
+import { formatDate, isoDate, readingTime, tagSlug, type Post } from '../lib/blog';
+interface Props {
+  post: Post;
+}
+const { post } = Astro.props;
+const { title, description, date, category, tags, draft } = post.data;
+---
+
+<article class="card linked">
+  {draft && <span class="draft-label">DRAFT</span>}
+  <div class="meta">
+    <span>{category}</span>
+    <time datetime={isoDate(date)}>{formatDate(date)}</time>
+    <span>{readingTime(post.body)} min read</span>
+  </div>
+  <h3><a href={`/blog/${post.id}/`}>{title}</a></h3>
+  <p>{description}</p>
+  {
+    tags.length > 0 && (
+      <div class="chips">
+        {tags.map((t) => (
+          <a class="chip" href={`/blog/tag/${tagSlug(t)}/`}>
+            {t}
+          </a>
+        ))}
+      </div>
+    )
+  }
+</article>

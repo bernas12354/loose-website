@@ -1,0 +1,86 @@
+---
+// Shared template for every SEO/content page:
+//   breadcrumbs → sky hero with H1 and a 1–2 sentence answer → page body (slot)
+//   (no visible freshness line: the review date lives only in JSON-LD dateModified and the sitemap)
+//   → FAQ → related links → download section → wellness note.
+// JSON-LD: BreadcrumbList always, FAQPage when `faq` is given, plus whatever the page passes in `jsonLd`.
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import FaqBlock from '../components/FaqBlock.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
+import DownloadSection from '../components/DownloadSection.astro';
+import WellnessNote from '../components/WellnessNote.astro';
+import { breadcrumbJsonLd, faqPageJsonLd, reviewedFor, webPageJsonLd, type Crumb, type FaqItem, type LinkItem } from '../lib/seo';
+
+interface Props {
+  title: string; // <title>
+  description: string; // meta description
+  h1: string;
+  answer: string; // answer-first lede, 1–2 sentences that stand on their own
+  eyebrow?: string;
+  crumbs: Crumb[]; // without Home; it is added automatically
+  faq?: FaqItem[];
+  related?: LinkItem[];
+  jsonLd?: object[];
+  download?: boolean;
+  wellness?: boolean;
+  wide?: boolean;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+}
+
+const {
+  title,
+  description,
+  h1,
+  answer,
+  eyebrow,
+  crumbs,
+  faq = [],
+  related = [],
+  jsonLd = [],
+  download = true,
+  wellness = true,
+  wide = false,
+  ogImage,
+  ogType,
+} = Astro.props;
+
+const allCrumbs = [{ label: 'Home', href: '/' }, ...crumbs];
+const reviewed = reviewedFor(Astro.url.pathname);
+// Every content page carries a dateModified that matches its visible date.
+const hasDate = jsonLd.some((d) => 'dateModified' in (d as Record<string, unknown>));
+const ld = [
+  breadcrumbJsonLd(allCrumbs),
+  ...(faq.length ? [faqPageJsonLd(faq)] : []),
+  ...jsonLd,
+  ...(hasDate ? [] : [webPageJsonLd({ title, description, path: Astro.url.pathname, reviewed })]),
+];
+---
+
+<BaseLayout title={title} description={description} jsonLd={ld} ogImage={ogImage} ogType={ogType}>
+  <section class="page-hero">
+    <div class="sec-bg">
+      <div class="cloud" style="left:-4%;top:40px;width:340px;height:113px"></div>
+      <div class="cloud" style="left:86%;top:120px;width:300px;height:100px"></div>
+    </div>
+    <div class="sec-inner page-hero-copy">
+      <Breadcrumbs crumbs={allCrumbs} />
+      {eyebrow && <div class="eyebrow">{eyebrow}</div>}
+      <h1>{h1}</h1>
+      <p class="hero-lede answer-first">{answer}</p>
+      <slot name="hero" />
+    </div>
+  </section>
+
+  <section class="sec content">
+    <div class="sec-bg"></div>
+    <div class:list={['sec-inner', wide ? 'wrap' : 'narrow', 'content-body']}>
+      <slot />
+      <FaqBlock items={faq} />
+      <RelatedLinks links={related} />
+      {download && <DownloadSection />}
+      {wellness && <WellnessNote />}
+    </div>
+  </section>
+</BaseLayout>

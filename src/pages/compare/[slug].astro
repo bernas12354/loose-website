@@ -1,0 +1,126 @@
+---
+import ContentLayout from '../../layouts/ContentLayout.astro';
+import CompareTable from '../../components/CompareTable.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import LooseStrengths from '../../components/LooseStrengths.astro';
+import { competitors, type App } from '../../data/competitors';
+import { looseFacts, LOOSE_EXTRA } from '../../data/loose';
+import { articleJsonLd, fullDate, reviewedFor, type FaqItem } from '../../lib/seo';
+
+export function getStaticPaths() {
+  return competitors.map((c) => ({ params: { slug: c.slug }, props: { app: c } }));
+}
+
+const { app } = Astro.props as { app: App };
+const path = `/compare/${app.slug}/`;
+const f = app.facts;
+const hasAndroid = /android/i.test(f.platforms ?? '');
+const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+const [d5, d10, d15] = LOOSE_EXTRA.planMinutes;
+
+const answer = `Choose Loose if you train at the gym and want a ${d5}, ${d10} or ${d15} minute routine for the muscles you just trained. Choose ${app.name} if you want ${lowerFirst(app.bestFor)}.`;
+
+const faq: FaqItem[] = [
+  {
+    q: `Is Loose better than ${app.name}?`,
+    a: `It depends on what you need. Loose is built for stretching after workouts, with routines that follow your training plan. ${app.name} is best for ${lowerFirst(app.bestFor)}.`,
+  },
+  {
+    q: `Does ${app.name} plan routines around my workouts?`,
+    a: f.trainingBased
+      ? `Not in a way we could verify. Its official pages mention ${lowerFirst(f.trainingBased)}. Loose plans around your training days, time and up to ${LOOSE_EXTRA.maxMusclesPerDay} muscles per day.`
+      : `Not according to its official pages, which do not mention it. Loose plans around your training days, time and up to ${LOOSE_EXTRA.maxMusclesPerDay} muscles per day.`,
+  },
+  {
+    q: `Does ${app.name} have more stretches than Loose?`,
+    a: app.library
+      ? `Yes. ${app.name}’s official pages state ${lowerFirst(app.library)}. Loose has ${LOOSE_EXTRA.stretchCount} stretches, arranged into routines by training day and time of day.`
+      : `Its official pages do not give a number. Loose has ${LOOSE_EXTRA.stretchCount} stretches, arranged into routines by training day and time of day.`,
+  },
+  {
+    q: `Does ${app.name} work on Android?`,
+    a: hasAndroid
+      ? 'Yes, according to its official pages. Loose is iPhone only.'
+      : `Not according to its official pages, which list ${f.platforms ?? 'Apple devices'}. Loose is iPhone only.`,
+  },
+  {
+    q: `Can I use Loose and ${app.name} together?`,
+    a: `Yes. They are separate apps, so you could use Loose for stretching after workouts and ${app.name} for ${lowerFirst(app.bestFor)}.`,
+  },
+];
+
+// Blog posts that cover the same comparison in more depth.
+const BLOG_POSTS: Record<string, { href: string; label: string }> = {
+  bend: { href: '/blog/loose-vs-bend/', label: 'Loose vs Bend: which stretching app is right for gym days?' },
+  flexor: { href: '/blog/loose-vs-flexor/', label: 'Loose vs Flexor: which stretching app fits a lifter?' },
+};
+const blogPost = BLOG_POSTS[app.slug];
+const others = competitors.filter((c) => c.slug !== app.slug);
+const related = [
+  ...(blogPost ? [{ href: blogPost.href, label: blogPost.label, note: 'On our blog' }] : []),
+  { href: '/compare/', label: 'All comparisons' },
+  { href: '/best-stretching-app/', label: 'Best stretching apps' },
+  { href: '/blog/best-stretching-apps-for-lifters/', label: 'Best stretching apps for lifters', note: 'On our blog' },
+  ...others.slice(0, 3).map((c) => ({ href: `/compare/${c.slug}/`, label: `Loose vs ${c.name}` })),
+];
+const title = `Loose vs ${app.name}: stretching app comparison`;
+const description = `Loose vs ${app.name} compared on platforms, guidance, planning around workouts, custom routines and consistency tracking. Last checked ${fullDate(app.checked)}.`;
+---
+
+<ContentLayout
+  title={title}
+  description={description}
+  h1={`Loose vs ${app.name}`}
+  answer={answer}
+  eyebrow="Compare"
+  crumbs={[
+    { label: 'Compare', href: '/compare/' },
+    { label: `Loose vs ${app.name}`, href: path },
+  ]}
+  faq={faq}
+  related={related}
+  jsonLd={[articleJsonLd({ title, description, path, reviewed: reviewedFor(path) })]}
+  wide
+>
+  <Disclosure apps={app.name} />
+
+  {
+    blogPost && (
+      <p class="note">
+        Read the longer write-up on our blog: <a href={blogPost.href}>{blogPost.label}</a>.
+      </p>
+    )
+  }
+
+  <section class="block">
+    <h2>Comparison table</h2>
+    <CompareTable
+      caption={`Loose vs ${app.name}. ${app.name} facts from its official pages.`}
+      cols={[
+        { name: 'Loose', facts: looseFacts },
+        { name: app.name, facts: f },
+      ]}
+    />
+  </section>
+
+  <LooseStrengths rival={app} />
+
+  <section class="block">
+    <h2>Where {app.name} is stronger</h2>
+    <ul>{app.strongerAt.map((s) => <li>{s}</li>)}</ul>
+  </section>
+
+  <section class="block">
+    <h2>Sources</h2>
+    <ul class="sources">
+      {
+        app.sources.map((s) => (
+          <li>
+            <a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a> ({s.url})
+          </li>
+        ))
+      }
+      <li>Loose facts: the Loose app itself.</li>
+    </ul>
+  </section>
+</ContentLayout>

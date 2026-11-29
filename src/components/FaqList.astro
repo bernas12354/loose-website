@@ -1,0 +1,25 @@
+---
+import { faqs } from '../data/faqs';
+import { SITE } from '../consts';
+
+// The contact email inside an answer is rendered as a mailto link (the JSON-LD keeps plain text).
+const parts = (text: string) => text.split(SITE.contactEmail);
+---
+
+<div class="faq-list">
+  {
+    faqs.map((f) => (
+      <details open>
+        <summary>{f.q}</summary>
+        <div class="answer">
+          {parts(f.a).map((p, i) => (
+            <>
+              {i > 0 && <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>}
+              {p}
+            </>
+          ))}
+        </div>
+      </details>
+    ))
+  }
+</div>

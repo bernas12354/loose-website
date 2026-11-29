@@ -1,0 +1,26 @@
+---
+import type { LinkItem } from '../lib/seo';
+interface Props {
+  links: LinkItem[];
+  title?: string;
+}
+const { links, title = 'Related' } = Astro.props;
+---
+
+{
+  links.length > 0 && (
+    <nav class="block related-links" aria-label={title}>
+      <h2>{title}</h2>
+      <ul class="link-grid">
+        {links.map((l) => (
+          <li>
+            <a href={l.href}>
+              <span class="link-label">{l.label}</span>
+              {l.note && <span class="link-note">{l.note}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}

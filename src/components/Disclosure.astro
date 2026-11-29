@@ -1,0 +1,13 @@
+---
+interface Props {
+  apps?: string;
+}
+const { apps = 'the other apps' } = Astro.props;
+---
+
+<p class="note">
+  <strong>Disclosure:</strong> This page is published by Loose, on Loose’s own website. We have not personally tested{' '}
+  {apps}. Everything we say about {apps} comes from their official website and App Store page, linked in the sources
+  below; anything those pages don’t state is marked “Not verified”. Features change, so check the sources for the
+  latest details.
+</p>

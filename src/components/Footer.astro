@@ -1,0 +1,30 @@
+---
+import { FOOTER_GROUPS, SITE } from '../consts';
+import AppIcon from './AppIcon.astro';
+---
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <div class="logo">
+      <AppIcon size={36} />Loose
+    </div>
+    <p>{SITE.description}</p>
+    <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+  </div>
+  <div class="footer-groups">
+    {
+      FOOTER_GROUPS.map((g) => (
+        <nav aria-label={g.title}>
+          <div class="footer-title">{g.title}</div>
+          <ul>
+            {g.links.map((l) => (
+              <li>
+                <a href={l.href}>{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))
+    }
+  </div>
+</footer>

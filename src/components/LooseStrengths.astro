@@ -1,0 +1,82 @@
+---
+// What Loose is built for, shown on comparison pages. Every statement is checked against the app
+// repo (see src/data/loose.ts for file references). `rival` adds an honest contrast for the
+// "Plan around your training" section, based only on that app's verified facts.
+import { LOOSE_EXTRA } from '../data/loose';
+import type { App } from '../data/competitors';
+
+interface Props {
+  rival?: App;
+}
+const { rival } = Astro.props;
+const [d5, d10, d15] = LOOSE_EXTRA.planMinutes;
+---
+
+<section class="block" id="built-for-gym-goers">
+  <h2>Built for gym-goers</h2>
+  <p>Loose starts from your training, not from a generic stretch of the day.</p>
+  <ul>
+    <li>
+      In the <a href="/features/plan/">Plan</a>, set your training days, the time you train and up to
+      {LOOSE_EXTRA.maxMusclesPerDay} muscles for each day.
+    </li>
+    <li>After a session, Home shows a Recommended routine for the muscles you just trained.</li>
+    <li>
+      Recommended routines are {d5}, {d10} or {d15} minutes. {d5} minutes is always available; {d10} and {d15} appear
+      when there are enough stretches for those muscles.
+    </li>
+  </ul>
+</section>
+
+<section class="block" id="plan-around-your-training">
+  <h2>Plan around your training</h2>
+  <p>
+    Generic daily stretching gives everyone the same kind of routine. Loose’s Plan knows your week: a body map shows what
+    you just trained, what is recovering and what is ready, based on your schedule rather than any measurement of your
+    body. When a planned workout ends, Loose can send a “Session done” reminder.
+  </p>
+  {
+    rival && (
+      <p>
+        {rival.facts.trainingBased
+          ? `${rival.name} offers ${rival.facts.trainingBased.charAt(0).toLowerCase() + rival.facts.trainingBased.slice(1)}, according to its official pages. We could not verify that it plans routines around your training days and the muscles you trained.`
+          : `We could not verify from ${rival.name}’s official pages whether it plans routines around your workouts.`}
+      </p>
+    )
+  }
+</section>
+
+<section class="block" id="quick-routines">
+  <h2>Quick routines</h2>
+  <ul>
+    <li>A {d5} minute Recommended routine is short enough to finish before you leave the gym.</li>
+    <li>
+      <a href="/routines/">Routines for each training day</a> (push, pull, lower body, chest and triceps, back and biceps)
+      take 4 to 14 minutes at Beginner, Intermediate or Advanced level.
+    </li>
+    <li>
+      Outside the gym: {LOOSE_EXTRA.timeOfDay.map((t) => `${t.name} (${t.minutes} minutes)`).join(', ')}.
+    </li>
+  </ul>
+</section>
+
+<section class="block" id="make-it-yours">
+  <h2>Make it yours</h2>
+  <p>
+    Build your own routine from Loose’s {LOOSE_EXTRA.stretchCount} stretches, set the time for each one and save it with
+    your own name, for example “After leg day”. Every stretch in any routine has a timer you can adjust.
+    <a href="/features/custom-routines/">How custom routines work</a>.
+  </p>
+</section>
+
+<section class="block" id="stay-consistent">
+  <h2>Stay consistent</h2>
+  <p>
+    Loose tracks your streak and shows a yearly calendar of every routine you complete. The
+    <a href="/features/looseness-score/">Looseness Score</a> (0 to 100) goes up when you complete routines and slowly
+    drops after two or more days without one.
+  </p>
+  <p>
+    To be clear: the Looseness Score measures how consistently you stretch. It is not a measure of flexibility.
+  </p>
+</section>

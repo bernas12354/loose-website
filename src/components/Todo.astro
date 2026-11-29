@@ -1,0 +1,31 @@
+---
+// Visible TODO marker for unconfirmed content. Renders ONLY in `npm run dev`; the production build
+// outputs nothing, so a missing value simply disappears from the live site.
+interface Props {
+  text: string;
+  block?: boolean;
+}
+const { text, block = false } = Astro.props;
+const Tag = block ? 'div' : 'span';
+---
+
+{import.meta.env.DEV && <Tag class:list={['dev-note', { 'dev-note-block': block }]}>TODO: {text}</Tag>}
+
+<style>
+  .dev-note {
+    display: inline-block;
+    background: #fff4c2;
+    color: #6b4e00;
+    border: 2px dashed #e0b400;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .dev-note-block {
+    display: block;
+    padding: 12px 16px;
+    margin: 16px 0;
+  }
+</style>

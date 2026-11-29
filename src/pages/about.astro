@@ -1,0 +1,59 @@
+---
+import ContentLayout from '../layouts/ContentLayout.astro';
+import { SITE } from '../consts';
+import { abs, contactPoint } from '../lib/seo';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: 'About Loose',
+    url: abs('/about/'),
+    mainEntity: {
+      '@type': 'Organization',
+      name: 'Loose',
+      url: SITE.url,
+      logo: abs('/brand/app-icon-512.png'),
+      contactPoint,
+    },
+  },
+];
+---
+
+<ContentLayout
+  title="About Loose: the stretching app for after your workouts"
+  description="About Loose, the iPhone stretching app for after workouts, mornings and evenings: what it is, what it is not, and how to contact us."
+  h1="About Loose"
+  answer={`${SITE.description} It plans around your training days and recommends a short routine for the muscles you just trained.`}
+  eyebrow="About"
+  crumbs={[{ label: 'About', href: '/about/' }]}
+  related={[
+    { href: '/how-it-works/', label: 'How Loose works' },
+    { href: '/features/', label: 'Features' },
+    { href: '/wellness-disclaimer/', label: 'Wellness disclaimer' },
+    { href: '/faq/', label: 'FAQ' },
+  ]}
+  jsonLd={jsonLd}
+>
+  <section class="block">
+    <h2>What Loose is</h2>
+    <p>
+      Loose turns your training plan into short stretching routines. You tell it when you train and which muscles, and it
+      recommends a routine for what you just worked. It also has wake-up, daily and before-bed routines, custom routines
+      and a Looseness Score to track the habit.
+    </p>
+  </section>
+
+  <section class="block">
+    <h2>What Loose is not</h2>
+    <p>
+      Loose is a general fitness and wellness app. It is not a medical device and does not diagnose, treat or prevent
+      any condition. See the <a href="/wellness-disclaimer/">wellness disclaimer</a>.
+    </p>
+  </section>
+
+  <section class="block" id="contact">
+    <h2>Contact</h2>
+    <p>Email us at <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+  </section>
+</ContentLayout>

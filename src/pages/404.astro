@@ -1,0 +1,39 @@
+---
+// Not-found page (built as /404.html, which GitHub Pages serves for unknown URLs). noindex.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+
+const links = [
+  { href: '/', label: 'Home', note: 'Start from the beginning' },
+  { href: '/stretches/', label: 'Stretches', note: 'All stretches, with how to do each one' },
+  { href: '/routines/', label: 'Routines', note: 'Every routine in the app' },
+  { href: '/blog/', label: 'Blog', note: 'Articles on stretching after the gym' },
+];
+---
+
+<BaseLayout
+  title="Page not found | Loose"
+  description="This page does not exist or has moved. Go to the Loose home page, the stretch library, the routine library or the blog to find what you were looking for."
+  noindex
+>
+  <PageHero title="Page not found" intro="This page doesn’t exist or has moved. Try one of these instead." />
+  <section class="sec content">
+    <div class="sec-bg"></div>
+    <div class="sec-inner narrow">
+      <nav class="block related-links" aria-label="Pages">
+        <ul class="link-grid">
+          {
+            links.map((l) => (
+              <li>
+                <a href={l.href}>
+                  <span class="link-label">{l.label}</span>
+                  <span class="link-note">{l.note}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+  </section>
+</BaseLayout>

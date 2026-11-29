@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import FaqList from '../components/FaqList.astro';
+import AppStoreBadge from '../components/AppStoreBadge.astro';
+import { faqJsonLd } from '../data/faqs';
+import { reviewedFor, webPageJsonLd } from '../lib/seo';
+const title = 'Loose FAQ: questions about the stretching app';
+const description =
+  'Answers to common questions about Loose, the iPhone app with guided stretching routines for after workouts, mornings and evenings.';
+
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  jsonLd={[faqJsonLd(), webPageJsonLd({ title, description, path: '/faq/', reviewed: reviewedFor('/faq/') })]}
+  crumbs={[{ label: 'FAQ', href: '/faq/' }]}
+>
+  <PageHero
+    title="Questions about Loose"
+    eyebrow="FAQ"
+    intro="Short answers about what Loose is, who it is for and what stretching can and cannot do."
+    crumbs={[{ label: 'FAQ', href: '/faq/' }]}
+  />
+  <section class="sec content">
+    <div class="sec-bg"></div>
+    <div class="sec-inner narrow">
+      <FaqList />
+      <div class="end-cta" style="margin-top:70px">
+        <h2>Ready to try it?</h2>
+        <AppStoreBadge />
+      </div>
+    </div>
+  </section>
+</BaseLayout>

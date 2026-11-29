@@ -1,0 +1,111 @@
+---
+// Template for /post-workout-stretching/ and /for/* pages.
+import ContentLayout from '../layouts/ContentLayout.astro';
+import stretchData from '../data/stretches.json';
+import { guides as stretchGuides } from '../data/stretch-guides';
+import { articleJsonLd, howToJsonLd, reviewedFor } from '../lib/seo';
+import type { Guide } from '../data/guides';
+
+interface Props {
+  guide: Guide;
+}
+const { guide } = Astro.props;
+const bySlug = Object.fromEntries(stretchData.map((s) => [s.slug, s]));
+const examples = guide.stretchSlugs.map((slug) => ({ s: bySlug[slug], g: stretchGuides[slug] })).filter((x) => x.s);
+const reviewed = reviewedFor(guide.path);
+const jsonLd = [
+  articleJsonLd({ title: guide.h1, description: guide.description, path: guide.path, reviewed }),
+  howToJsonLd({
+    name: `${guide.h1} in three steps`,
+    description: guide.answer,
+    path: guide.path,
+    reviewed,
+    steps: guide.steps,
+  }),
+];
+const crumbs = [{ label: guide.crumb, href: guide.path }];
+---
+
+<ContentLayout
+  title={guide.title}
+  description={guide.description}
+  h1={guide.h1}
+  answer={guide.answer}
+  eyebrow={guide.eyebrow}
+  crumbs={crumbs}
+  faq={guide.faq}
+  related={guide.related}
+  jsonLd={jsonLd}
+>
+  <section class="block">
+    <h2>Choose your routine</h2>
+    <div class="choice-grid">
+      {
+        guide.choices.map((c) => (
+          <a href={c.href}>
+            <strong>{c.title}</strong>
+            <span>{c.text}</span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Choose, preview, follow</h2>
+    <ol>
+      {
+        guide.steps.map((s, i) => (
+          <li id={`step-${i + 1}`}>
+            <strong>{s.name}.</strong> {s.text}
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="block">
+    <h2>Example stretches</h2>
+    <div class="table-wrap">
+      <table>
+        <caption>Timings are the defaults in Loose routines</caption>
+        <thead>
+          <tr><th scope="col">Stretch</th><th scope="col">Time</th><th scope="col">Easier version</th></tr>
+        </thead>
+        <tbody>
+          {
+            examples.map(({ s, g }) => (
+              <tr>
+                <th scope="row">
+                  <a href={`/stretches/${s.slug}/`}>{s.name}</a>
+                </th>
+                <td>{s.defaultDuration ? `${s.defaultDuration} s` : 'Your choice'}</td>
+                <td>{g?.easier}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>{guide.tipsTitle}</h2>
+    {
+      guide.tips.map((t) => (
+        <>
+          <h3>{t.title}</h3>
+          <p>{t.text}</p>
+        </>
+      ))
+    }
+  </section>
+
+  <section class="block">
+    <h2>What stretching does and doesn’t do</h2>
+    <h3>What it does</h3>
+    <ul>{guide.does.map((d) => <li>{d}</li>)}</ul>
+    <h3>What it doesn’t do</h3>
+    <ul>{guide.doesNot.map((d) => <li>{d}</li>)}</ul>
+  </section>
+</ContentLayout>
