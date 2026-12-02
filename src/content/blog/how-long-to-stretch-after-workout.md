@@ -19,7 +19,7 @@ faq:
     answer: "No, but a little most days builds flexibility fastest. Two or three times a week is the minimum that shows results."
 ---
 
-**Five to ten minutes is enough for most people:** hold each stretch for 20 to 30 seconds and repeat it once or twice for the muscles you trained. Public health guidance suggests about 60 seconds of total stretching per muscle group, which you can split into 2 to 4 holds.
+**Five to ten minutes is enough for most people:** hold each stretch for 20 to 30 seconds and repeat it once or twice for the muscles you trained. A common guideline is about 60 seconds of total stretching per muscle group, split into 2 to 4 holds.
 
 ## The simple numbers
 

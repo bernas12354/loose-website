@@ -51,9 +51,9 @@ faq:
 
 ## Other stretching apps to compare
 
-- **Stretch:** created by a certified personal trainer and stretching coach (Sam Gach). Full-length classes, structured programs and quick routines. Better if you want instructor-led classes.
+- **Stretch:** created by Sam Gach, a certified personal trainer, yoga teacher and stretching coach. Full-length classes, structured programs and quick routines. Better if you want expert-led classes.
 - **StretchNow:** guided workouts with voice, haptic and visual cues, plus reminders to build the habit.
-- **AZ Stretch:** lets you set the length of your daily routine and create your own routine.
+- **AZ Stretch** (listed on the App Store as Stretch Zone and Flexibility): lets you set the length of your daily routine and create your own routine.
 
 Descriptions come from each app's App Store page.
 
