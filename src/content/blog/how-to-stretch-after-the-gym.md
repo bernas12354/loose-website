@@ -44,7 +44,7 @@ Pick the stretches that match what you trained. If you do not want to think abou
 4. **Hamstring stretch (one leg on a bench or the floor):** 30 seconds per side.
 5. **Glute stretch (figure-four):** 30 seconds per side.
 
-That is about five minutes including the switch between sides. After a lower-body session, try the [best stretches after leg day](/blog/best-stretches-after-leg-day/) instead.
+That is about five minutes including the switch between sides. After a lower-body session, try the [best stretches after leg day](/blog/best-stretches-after-leg-day/) instead. For days when you do not train, there is a [quick full-body stretching routine for beginners](/blog/quick-stretching-routine-for-beginners/).
 
 ## How long should you hold each stretch?
 

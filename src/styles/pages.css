@@ -925,6 +925,16 @@
 .stretch-group {
   scroll-margin-top: 20px;
 }
+/* /blog/ archive links and month sections */
+.blog-archive {
+  align-items: center;
+}
+.blog-archive strong {
+  color: var(--ink);
+}
+.blog-month {
+  margin-top: 48px;
+}
 /* No extra space above the first block of long-form text (legal pages, posts). */
 .prose > :first-child {
   margin-top: 0;

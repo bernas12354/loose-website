@@ -16,6 +16,12 @@ for (const file of readdirSync(blogDir).filter((f) => /\.mdx?$/.test(f))) {
   const get = (k) => fm.match(new RegExp(`^${k}:\\s*["']?([0-9]{4}-[0-9]{2}-[0-9]{2})`, 'm'))?.[1];
   const date = get('updated') ?? get('date');
   if (date) lastmod.set(`${SITE_URL}/blog/${file.replace(/\.mdx?$/, '')}/`, date);
+  // Monthly archive pages: the newest date among that month's posts.
+  const published = get('date');
+  if (published && !/^draft:\s*true/m.test(fm)) {
+    const archive = `${SITE_URL}/blog/archive/${published.slice(0, 7).replace('-', '/')}/`;
+    if (date > (lastmod.get(archive) ?? '')) lastmod.set(archive, date);
+  }
 }
 
 export default defineConfig({

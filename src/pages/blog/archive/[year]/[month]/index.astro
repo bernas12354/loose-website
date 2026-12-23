@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../../../../layouts/BaseLayout.astro';
+import PageHero from '../../../../../components/PageHero.astro';
+import PostCard from '../../../../../components/PostCard.astro';
+import { getPosts, groupByMonth, type MonthGroup } from '../../../../../lib/blog';
+import { fitDescription } from '../../../../../lib/seo';
+
+// One page per month that has posts: /blog/archive/2026/12/
+export async function getStaticPaths() {
+  return groupByMonth(await getPosts()).map((group) => {
+    const [year, month] = group.id.split('-');
+    return { params: { year, month }, props: { group } };
+  });
+}
+
+interface Props {
+  group: MonthGroup;
+}
+const { label, href, posts } = Astro.props.group;
+const crumbs = [
+  { label: 'Blog', href: '/blog/' },
+  { label, href },
+];
+---
+
+<BaseLayout
+  title={`${label} posts | Loose blog`}
+  description={fitDescription([
+    `Loose blog posts published in ${label}: practical articles on stretching, flexibility and mobility.`,
+    'Routines, timings and app comparisons.',
+  ])}
+  crumbs={crumbs}
+>
+  <PageHero title={label} eyebrow="Archive" intro={`${posts.length} ${posts.length === 1 ? 'post' : 'posts'}`} crumbs={crumbs}>
+    <a class="text-link" href="/blog/">All posts</a>
+  </PageHero>
+  <section class="sec content">
+    <div class="sec-bg"></div>
+    <div class="sec-inner wrap">
+      <div class="card-grid">
+        {posts.map((post) => <PostCard post={post} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

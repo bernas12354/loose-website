@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { monthYear } from './seo';
 
 export type Post = CollectionEntry<'blog'>;
 
@@ -28,6 +29,25 @@ export const formatDate = (d: Date) =>
   d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 export const isoDate = (d: Date) => d.toISOString().slice(0, 10);
+
+export interface MonthGroup {
+  id: string; // YYYY-MM, used as the anchor on /blog/
+  href: string; // archive page, e.g. /blog/archive/2026/12/
+  label: string; // e.g. "December 2026"
+  posts: Post[];
+}
+
+// Posts grouped by the month and year of their publish date, in the order given (newest first from getPosts).
+export function groupByMonth(posts: Post[]): MonthGroup[] {
+  const groups = new Map<string, MonthGroup>();
+  for (const post of posts) {
+    const iso = isoDate(post.data.date);
+    const id = iso.slice(0, 7);
+    if (!groups.has(id)) groups.set(id, { id, href: `/blog/archive/${id.replace('-', '/')}/`, label: monthYear(iso), posts: [] });
+    groups.get(id)!.posts.push(post);
+  }
+  return [...groups.values()];
+}
 
 // Related posts: most shared tags first, then same category, then newest.
 export function relatedPosts(post: Post, all: Post[], limit = 3): Post[] {

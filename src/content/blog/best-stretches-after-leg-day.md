@@ -66,7 +66,7 @@ Place your hands on a wall, step one foot back, keep the heel down, and lean in 
 
 Honestly, not much. Studies on stretching and delayed onset muscle soreness (DOMS) show little to no meaningful effect. Light movement, such as a short walk, tends to feel better, and the soreness fades over a day or two either way.
 
-What stretching does help with is flexibility and range of motion. Over time that can make it easier to squat deeper and move through your hips more freely. It also gives you a few calm minutes to cool down. That is the reason to do it.
+What stretching does help with is flexibility and range of motion. Over time that can make it easier to squat deeper and move through your hips more freely. It also gives you a few calm minutes to cool down. That is the reason to do it. If your hips feel tight on other days too, try these [stretches for tight hips](/blog/stretches-for-tight-hips/).
 
 ## Tips for a better leg day cool-down
 

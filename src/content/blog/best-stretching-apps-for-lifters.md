@@ -108,7 +108,7 @@ No app can promise to stop soreness. A Cochrane review found little or no effect
 
 *Stop any stretch that causes sharp pain, tingling or numbness. This article is general fitness information, not medical advice.*
 
-You can find [Loose on the App Store](https://apps.apple.com/app/id6792308380). For head-to-head detail, see [Loose vs Flexor](/blog/loose-vs-flexor/) and [Loose vs Bend](/blog/loose-vs-bend/).
+You can find [Loose on the App Store](https://apps.apple.com/app/id6792308380). For head-to-head detail, see [Loose vs Flexor](/blog/loose-vs-flexor/) and [Loose vs Bend](/blog/loose-vs-bend/). If you are not training for the gym, see our general [comparison of the best stretching apps](/blog/best-stretching-apps/).
 
 **Sources**
 

@@ -33,7 +33,7 @@ title: ${yaml(title)}
 description: "" # one or two sentences, shown in search results and on the blog index
 date: ${today}
 # updated: ${today}
-category: "Stretching guides" # App comparisons, Gym recovery or Stretching guides
+category: "Stretching guides" # App comparisons, Gym recovery, Quick routines or Stretching guides
 tags: []
 draft: true # set to false to publish
 # faq:

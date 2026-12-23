@@ -18,9 +18,9 @@ Preview with `npm run dev`. Drafts show there with a DRAFT label. They are never
 |---|---|---|
 | `title` | yes | Plain, specific, the question people search for. |
 | `description` | yes | One or two sentences. Used in search results, social cards and the blog index. |
-| `date` | yes | Publish date, `YYYY-MM-DD`. |
+| `date` | yes | Publish date, `YYYY-MM-DD`. The blog index groups posts by the month and year of this date. |
 | `updated` | no | Set when you make a meaningful change. Shown as "Last updated". |
-| `category` | yes | One of: `App comparisons`, `Gym recovery`, `Stretching guides`. |
+| `category` | yes | One of: `App comparisons`, `Gym recovery`, `Quick routines`, `Stretching guides`. |
 | `tags` | no | A few short tags, e.g. `["Leg day", "Hamstrings"]`. Each tag gets a page at `/blog/tag/<tag>/`. |
 | `draft` | yes | `true` until it is ready. |
 | `faq` | no | List of `question` / `answer` pairs. Shown at the end of the post and added as FAQPage structured data. |

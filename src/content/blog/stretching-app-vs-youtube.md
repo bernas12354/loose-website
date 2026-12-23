@@ -57,6 +57,6 @@ faq:
 
 Descriptions come from each app's App Store page.
 
-**Read next:** [How long should you stretch after a workout?](/blog/how-long-to-stretch-after-workout/), [Best stretches after the gym, by muscle](/blog/best-stretches-after-gym/) and [Should I stretch after a workout?](/blog/stretch-after-workout/)
+**Read next:** [Best stretching apps in 2026: compared](/blog/best-stretching-apps/), [How long should you stretch after a workout?](/blog/how-long-to-stretch-after-workout/), [Best stretches after the gym, by muscle](/blog/best-stretches-after-gym/) and [Should I stretch after a workout?](/blog/stretch-after-workout/)
 
 *This article is general fitness information, not medical advice. If you have an injury or ongoing pain, talk to a healthcare professional.*

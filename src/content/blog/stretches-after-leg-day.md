@@ -43,7 +43,7 @@ faq:
 - **Full routine:** all eight take roughly 8 to 10 minutes.
 - **Order:** the order above moves from the hips down to the thighs, so you don't need to switch positions much.
 
-If you would rather follow a timer than count in your head, an app helps. [Loose](https://apps.apple.com/app/id6792308380) has a [lower body (leg day) routine](/routines/leg-day/) with the stretches queued and timed, so you can follow along without checking the clock. You can also see our [post-workout stretching guide](/post-workout-stretching/) for other training days.
+If you would rather follow a timer than count in your head, an app helps. [Loose](https://apps.apple.com/app/id6792308380) has a [lower body (leg day) routine](/routines/leg-day/) with the stretches queued and timed, so you can follow along without checking the clock. You can also see our [post-workout stretching guide](/post-workout-stretching/) for other training days, or our [stretches for tight hips](/blog/stretches-for-tight-hips/) if your hips need extra attention.
 
 ## A reality check on soreness
 

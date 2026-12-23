@@ -2,10 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import PostCard from '../../components/PostCard.astro';
-import { getPosts } from '../../lib/blog';
+import { getPosts, groupByMonth } from '../../lib/blog';
 import { SITE } from '../../consts';
 
 const posts = await getPosts();
+const months = groupByMonth(posts);
 const published = posts.filter((p) => !p.data.draft);
 const jsonLd = [
   {
@@ -40,11 +41,26 @@ const jsonLd = [
     <div class="sec-inner wrap">
       {
         posts.length ? (
-          <div class="card-grid">
-            {posts.map((post) => (
-              <PostCard post={post} />
+          <>
+            <nav class="group-jump blog-archive" aria-labelledby="archive-label">
+              <strong id="archive-label">Archive</strong>
+              {months.map((m) => (
+                <a href={m.href}>
+                  {m.label} <span>({m.posts.length})</span>
+                </a>
+              ))}
+            </nav>
+            {months.map((m) => (
+              <section id={m.id} class="stretch-group blog-month">
+                <h2 class="group-title">{m.label}</h2>
+                <div class="card-grid">
+                  {m.posts.map((post) => (
+                    <PostCard post={post} />
+                  ))}
+                </div>
+              </section>
             ))}
-          </div>
+          </>
         ) : (
           <p class="empty">The first posts are on their way.</p>
         )
